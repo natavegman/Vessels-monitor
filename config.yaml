@@ -1,0 +1,208 @@
+# Конфигурация Vessel Monitor (секреты — только через переменные окружения)
+
+datalastic:
+  vessel_find_enabled: true
+  # Vessel Finder: фильтрация по типу. Эндпоинт /vessel — только поиск одного судна по imo/mmsi/uuid.
+  base_url: "https://api.datalastic.com/api/v0/vessel_find"
+  request_timeout_seconds: 30
+  # Пауза между разными vessel_filters (снижает 402 Rate Limit при частых вызовах)
+  sleep_between_filter_requests_seconds: 2
+  # Повторы при HTTP 402/429: число повторов после первой неудачи = rate_limit_max_retries
+  rate_limit_max_retries: 4
+  rate_limit_initial_delay_seconds: 3
+  # vessel_find — справочник; поле destination часто пустое → отбор по ключевым словам даёт 0 IMO.
+  # false — взять все IMO с ответа API (первая страница, до 500 судов на фильтр).
+  # true + use_live_vessel_for_destination: true — фильтр по реальному AIS (/vessel на каждое IMO, кредиты).
+  filter_by_destination_keywords: false
+  match_destination_fields:
+    - destination
+  use_live_vessel_for_destination: false
+  vessel_live_base_url: "https://api.datalastic.com/api/v0/vessel"
+  live_vessel_max_imos: 300
+  live_vessel_sleep_seconds: 0.25
+  # Для live-фильтра по AIS (use_live_vessel_for_destination: true): Мед, Гибралтар, Суэц
+  destination_keywords:
+    - WVB
+    - WALVIS
+    - LPA
+    - LAS PALMAS
+    - PALMAS
+    - TANGIER
+    - TANGER
+    - MAPTM
+    - ALGECIRAS
+    - GIBRALTAR
+    - SUEZ
+    - PORT SAID
+    - PORT-SAID
+    - SCA
+  # type / type_specific — как в таблице Ship Types Datalastic (регистр и пробелы важны).
+  # Полный справочник ВСЕХ комбинаций type + type_specific (~1725 шт.) — файл
+  # datalastic_vessel_types_catalog.yaml (код его не читает; копируйте строки в vessel_filters).
+  #
+  # Ниже — все допустимые значения ОДНОГО поля type (первая колонка таблицы Datalastic).
+  # Запрос только с type: — узкий класс; для подтипа добавьте type_specific из каталога.
+  vessel_type_values_reference:
+    - type: Anti-Pollution
+    - type: Anti-Pollution Vessel
+    - type: Beacon, Cardinal E
+    - type: Beacon, Cardinal N
+    - type: Beacon, Cardinal S
+    - type: Beacon, Cardinal W
+    - type: Beacon, Isolated danger
+    - type: Beacon, Port Hand
+    - type: Beacon, Preferred Channel Port hand
+    - type: Beacon, Preferred Channel Starboard hand
+    - type: Beacon, Safe Water
+    - type: Beacon, Special Mark
+    - type: Beacon, Starboard Hand
+    - type: Cardinal Mark E
+    - type: Cardinal Mark N
+    - type: Cardinal Mark S
+    - type: Cardinal Mark W
+    - type: Cargo
+    - type: Cargo - Hazard A (Major)
+    - type: Cargo - Hazard B
+    - type: Cargo - Hazard C (Minor)
+    - type: Cargo - Hazard D (Recognizable)
+    - type: "Cargo: Hazardous category A"
+    - type: "Cargo: Hazardous category B"
+    - type: "Cargo: Hazardous category C"
+    - type: "Cargo: Hazardous category D"
+    - type: Dive Ops
+    - type: Dive Vessel
+    - type: Dredger
+    - type: Fishing
+    - type: High Speed Craft
+    - type: HSC
+    - type: Isolated Danger
+    - type: Law Enforce
+    - type: Law Enforcement
+    - type: Leading Light Front
+    - type: Leading Light Rear
+    - type: Light Vessel
+    - type: Light, without Sectors
+    - type: Light, with Sectors
+    - type: Local Vessel
+    - type: Manned VTS
+    - type: Medical Trans
+    - type: Military Ops
+    - type: Navigation Aid
+    - type: OffShore Structure
+    - type: Other
+    - type: Passenger
+    - type: Pilot Vessel
+    - type: Pleasure Craft
+    - type: Port Hand Mark
+    - type: Port Tender
+    - type: Preferred Channel Port Hand
+    - type: Preferred Channel Starboard Hand
+    - type: RACON
+    - type: Reference Point
+    - type: Reserved
+    - type: Safe Water
+    - type: Sailing Vessel
+    - type: SAR
+    - type: SAR Aircraft
+    - type: Search and Rescue Aircraft
+    - type: Search and Rescue Vessel
+    - type: Spare
+    - type: Special Craft
+    - type: Starboard Hand Mark
+    - type: Tanker
+    - type: Tanker - Hazard A (Major)
+    - type: Tanker - Hazard B
+    - type: Tanker - Hazard C (Minor)
+    - type: Tanker - Hazard D (Recognizable)
+    - type: "Tanker: Hazardous category A"
+    - type: "Tanker: Hazardous category B"
+    - type: "Tanker: Hazardous category C"
+    - type: "Tanker: Hazardous category D"
+    - type: Tug
+    - type: Unspecified
+    - type: WIG
+    - type: Wing In Grnd
+    - type: none
+
+  # Активные фильтры для запуска (оставьте нужные; каждый пункт = отдельный запрос к API).
+  vessel_filters:
+    - type: Tanker
+    - type: Cargo
+      type_specific: Bulk Carrier
+
+  # Суда в радиусе от порта (AIS). Списывает кредиты по числу найденных судов.
+  # Включайте точечно, чтобы не расходовать лимит. UN/LOCODE проверьте в port_find Datalastic.
+  inradius:
+    enabled: false
+    base_url: "https://api.datalastic.com/api/v0/vessel_inradius"
+    sleep_between_queries_seconds: 2
+    vessel_types:
+      type: Tanker
+    queries:
+      - port_unlocode: NAWVB
+        radius: 35
+        label: Walvis Bay
+      - port_unlocode: ZACPT
+        radius: 35
+        label: Cape Town
+      - port_unlocode: ESLPA
+        radius: 30
+        label: Las Palmas
+      - port_unlocode: ESALG
+        radius: 25
+        label: Algeciras
+      - port_unlocode: MAPTM
+        radius: 25
+        label: Tanger Med
+      - port_unlocode: EGSUZ
+        radius: 30
+        label: Suez
+
+equasis:
+  # У Equasis массовый автоматический сбор обычно запрещён условиями использования.
+  # Ниже — намеренно медленные настройки: 1 IMO за вызов, длинные паузы, джиттер. Увеличивайте паузы при предупреждениях.
+  # false — не вызывать CLI; заглушки без данных Equasis.
+  # 2026-04-03: Equasis ограничил аккаунт до ~00:00 — пока false; после разблокировки снова true.
+  enabled: false
+  # vessel — официальный equasis-cli (pipx): `equasis --output json vessel --imo-file ...`
+  # legacy — сторонний инструмент с подкомандой `batch /file ... /format json` (NDJSON по строкам).
+  cli_mode: vessel
+  # Секунды на один вызов equasis на один чанк (см. chunk_size). 0 — без ограничения.
+  batch_timeout_seconds: 28800
+  # Сколько IMO за один запуск CLI. 1 — минимальная нагрузка (рекомендуется). 0 — всё одним запуском (нежелательно для Equasis).
+  chunk_size: 1
+  # Базовая пауза между вызовами CLI (сек). 0 — без паузы (не рекомендуется).
+  sleep_between_chunks_seconds: 120
+  # Случайная добавка 0…N секунд к паузе (менее предсказуемый интервал).
+  sleep_jitter_seconds: 60
+  # Повторный запуск: не дергать Equasis для судов, у которых в vessels_enriched.json уже есть данные (не заглушка).
+  reuse_previous_json: true
+  # Имя в PATH или абсолютный путь к исполняемому файлу equasis. Переменная EQUASIS_CLI имеет приоритет.
+  cli_path: equasis
+
+outputs:
+  log_file: vessel_monitor.log
+  json_file: vessels_enriched.json
+  csv_file: vessels_enriched.csv
+
+notion:
+  sleep_seconds: 0.5
+  company_name_property: "Company Name"
+  # В поле Descriprion — полный текстовый дамп всех полей из ответа Equasis (по алфавиту ключей).
+  equasis_full_dump_in_description: true
+  description_max_chars: 100000
+
+notion_properties:
+  name: "Ship Name"
+  imo: "IMO"
+  region: "Region"
+  ship_type: "Ship Type"
+  ship_subtype: "Ship SubType"
+  year_built: "YearOfBuild"
+  flag: "FLAG"
+  company: "COMPANY"
+  commercial_manager: "COMMERCIAL MANAGER"
+  ism_manager: "ISM MANAGER"
+  registered_owner: "REGISTERED OWNER"
+  description: "Descriprion"
+  last_updated: "Last Updated"

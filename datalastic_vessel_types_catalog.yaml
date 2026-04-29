@@ -1,0 +1,3456 @@
+# Справочник Datalastic: пары type + type_specific для vessel_find / vessel_inradius.
+# Сгенерировано из таблицы Ship Types на datalastic.com/api-reference.
+# Скопируйте нужные элементы в config.yaml -> datalastic.vessel_filters
+# Код vessel_monitor.py этот файл не читает — только для удобства.
+
+vessel_types_catalog:
+  - type: Anti-Pollution
+    type_specific: Anchor Handling Vessel
+  - type: Anti-Pollution
+    type_specific: Anti-Pollution
+  - type: Anti-Pollution
+    type_specific: Bunkering Tanker
+  - type: Anti-Pollution
+    type_specific: Buoy-Laying Vessel
+  - type: Anti-Pollution
+    type_specific: Crew Boat
+  - type: Anti-Pollution
+    type_specific: Drilling Jack Up
+  - type: Anti-Pollution
+    type_specific: Fire Fighting Vessel
+  - type: Anti-Pollution
+    type_specific: Fish Carrier
+  - type: Anti-Pollution
+    type_specific: Fishery Patrol Vessel
+  - type: Anti-Pollution
+    type_specific: Fishing Vessel
+  - type: Anti-Pollution
+    type_specific: General Cargo
+  - type: Anti-Pollution
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Anti-Pollution
+    type_specific: Inland, Motor Tanker
+  - type: Anti-Pollution
+    type_specific: Inland Passenger Ship
+  - type: Anti-Pollution
+    type_specific: Inland Supply Vessel
+  - type: Anti-Pollution
+    type_specific: Inland Tanker
+  - type: Anti-Pollution
+    type_specific: Motor Hopper
+  - type: Anti-Pollution
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Anti-Pollution
+    type_specific: Naval Patrol Vessel
+  - type: Anti-Pollution
+    type_specific: Offshore Supply Ship
+  - type: Anti-Pollution
+    type_specific: Oil Products Tanker
+  - type: Anti-Pollution
+    type_specific: Passenger or Cargo Ship
+  - type: Anti-Pollution
+    type_specific: Patrol Vessel
+  - type: Anti-Pollution
+    type_specific: Platform
+  - type: Anti-Pollution
+    type_specific: Pollution Control Vessel
+  - type: Anti-Pollution
+    type_specific: Research or Survey Vessel
+  - type: Anti-Pollution
+    type_specific: Special Vessel
+  - type: Anti-Pollution
+    type_specific: Supply Vessel
+  - type: Anti-Pollution
+    type_specific: Tender
+  - type: Anti-Pollution
+    type_specific: Trawler
+  - type: Anti-Pollution
+    type_specific: Tug
+  - type: Anti-Pollution
+    type_specific: Tug or Supply Vessel
+  - type: Anti-Pollution
+    type_specific: Utility Vessel
+  - type: Anti-Pollution
+    type_specific: Water Tanker
+  - type: Anti-Pollution
+    type_specific: Work Vessel
+  - type: Anti-Pollution Vessel
+    type_specific: Anti-Pollution Vessel
+  - type: Beacon, Cardinal E
+    type_specific: Beacon, Cardinal E
+  - type: Beacon, Cardinal E
+    type_specific: General Cargo
+  - type: Beacon, Cardinal E
+    type_specific: Patrol Vessel
+  - type: Beacon, Cardinal E
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Beacon, Cardinal N
+    type_specific: Beacon, Cardinal N
+  - type: Beacon, Cardinal N
+    type_specific: Tug
+  - type: Beacon, Cardinal S
+    type_specific: Beacon, Cardinal S
+  - type: Beacon, Cardinal W
+    type_specific: Beacon, Cardinal W
+  - type: Beacon, Cardinal W
+    type_specific: Fishing Vessel
+  - type: Beacon, Cardinal W
+    type_specific: Offshore Supply Ship
+  - type: Beacon, Cardinal W
+    type_specific: Research or Survey Vessel
+  - type: Beacon, Cardinal W
+    type_specific: Tug
+  - type: Beacon, Isolated danger
+    type_specific: Beacon, Isolated danger
+  - type: Beacon, Isolated danger
+    type_specific: Crane Ship
+  - type: Beacon, Isolated danger
+    type_specific: Trawler
+  - type: Beacon, Port Hand
+    type_specific: Beacon, Port Hand
+  - type: Beacon, Port Hand
+    type_specific: Offshore Supply Ship
+  - type: Beacon, Port Hand
+    type_specific: Ro-Ro Cargo
+  - type: Beacon, Preferred Channel Port hand
+    type_specific: Beacon, Preferred Channel Port hand
+  - type: Beacon, Preferred Channel Port hand
+    type_specific: Platform
+  - type: Beacon, Preferred Channel Port hand
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Beacon, Preferred Channel Port hand
+    type_specific: Vehicles Carrier
+  - type: Beacon, Preferred Channel Starboard hand
+    type_specific: Beacon, Preferred Channel Starboard hand
+  - type: Beacon, Safe Water
+    type_specific: Beacon, Safe Water
+  - type: Beacon, Safe Water
+    type_specific: Reefer
+  - type: Beacon, Special Mark
+    type_specific: Beacon, Special Mark
+  - type: Beacon, Special Mark
+    type_specific: Inland Tanker
+  - type: Beacon, Starboard Hand
+    type_specific: Beacon, Starboard Hand
+  - type: Cardinal Mark E
+    type_specific: Cardinal Mark E
+  - type: Cardinal Mark E
+    type_specific: Fishing Vessel
+  - type: Cardinal Mark E
+    type_specific: Offshore Supply Ship
+  - type: Cardinal Mark E
+    type_specific: Oil Products Tanker
+  - type: Cardinal Mark N
+    type_specific: Cardinal Mark N
+  - type: Cardinal Mark N
+    type_specific: General Cargo
+  - type: Cardinal Mark S
+    type_specific: Cardinal Mark S
+  - type: Cardinal Mark W
+    type_specific: Cardinal Mark W
+  - type: Cardinal Mark W
+    type_specific: Trawler
+  - type: Cargo
+    type_specific: Accommodation Barge
+  - type: Cargo
+    type_specific: Accommodation Vessel
+  - type: Cargo
+    type_specific: Aggregates Carrier
+  - type: Cargo
+    type_specific: Anchor Handling Vessel
+  - type: Cargo
+    type_specific: Asphalt or Bitumen Tanker
+  - type: Cargo
+    type_specific: Barge Carrier
+  - type: Cargo
+    type_specific: Bulk Carrier
+  - type: Cargo
+    type_specific: Bulker
+  - type: Cargo
+    type_specific: Bunkering Tanker
+  - type: Cargo
+    type_specific: Buoy-Laying Vessel
+  - type: Cargo
+    type_specific: Cable Layer
+  - type: Cargo
+    type_specific: Cabu Carrier
+  - type: Cargo
+    type_specific: Cargo
+  - type: Cargo
+    type_specific: Cargo Barge
+  - type: Cargo
+    type_specific: Cargo or Containership
+  - type: Cargo
+    type_specific: Cement Carrier
+  - type: Cargo
+    type_specific: Construction Support Vessel
+  - type: Cargo
+    type_specific: Container
+  - type: Cargo
+    type_specific: Container Ship
+  - type: Cargo
+    type_specific: Crane Ship
+  - type: Cargo
+    type_specific: Crew Boat
+  - type: Cargo
+    type_specific: Crude Oil Tanker
+  - type: Cargo
+    type_specific: Deck Cargo Pontoon
+  - type: Cargo
+    type_specific: Deck Cargo Ship
+  - type: Cargo
+    type_specific: Diving Support Vessel
+  - type: Cargo
+    type_specific: Dredger
+  - type: Cargo
+    type_specific: Drilling Jack Up
+  - type: Cargo
+    type_specific: Drill Ship
+  - type: Cargo
+    type_specific: Edible Oil Tanker
+  - type: Cargo
+    type_specific: Exhibition Ship
+  - type: Cargo
+    type_specific: Factory Trawler
+  - type: Cargo
+    type_specific: Fire Fighting Vessel
+  - type: Cargo
+    type_specific: Fish Carrier
+  - type: Cargo
+    type_specific: Fishery Patrol Vessel
+  - type: Cargo
+    type_specific: Fishery Research Vessel
+  - type: Cargo
+    type_specific: Fish Factory
+  - type: Cargo
+    type_specific: Fishing Vessel
+  - type: Cargo
+    type_specific: Floating Crane
+  - type: Cargo
+    type_specific: Floating Storage or Production
+  - type: Cargo
+    type_specific: Fruit Juice Tanker
+  - type: Cargo
+    type_specific: General Cargo
+  - type: Cargo
+    type_specific: Grab Dredger
+  - type: Cargo
+    type_specific: Grab Hopper Dredger
+  - type: Cargo
+    type_specific: Heavy Lift Vessel
+  - type: Cargo
+    type_specific: Heavy Load Carrier
+  - type: Cargo
+    type_specific: Hopper Barge
+  - type: Cargo
+    type_specific: Hopper Dredger
+  - type: Cargo
+    type_specific: Houseboat
+  - type: Cargo
+    type_specific: Icebreaker
+  - type: Cargo
+    type_specific: Inland, Bulk Carrier maritime
+  - type: Cargo
+    type_specific: Inland, Bunkership
+  - type: Cargo
+    type_specific: Inland Cargo
+  - type: Cargo
+    type_specific: Inland, Container Vessel
+  - type: Cargo
+    type_specific: Inland Dredger
+  - type: Cargo
+    type_specific: Inland, Fast Ship
+  - type: Cargo
+    type_specific: Inland, Fishing Boat
+  - type: Cargo
+    type_specific: Inland, Freightbarge
+  - type: Cargo
+    type_specific: Inland, Gas Tanker
+  - type: Cargo
+    type_specific: Inland, General Cargo maritime
+  - type: Cargo
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Cargo
+    type_specific: Inland, Motor Freighter
+  - type: Cargo
+    type_specific: Inland, Motor Freighter Pushing Freighter(s)
+  - type: Cargo
+    type_specific: Inland, Motor Freighter, Tug
+  - type: Cargo
+    type_specific: Inland, Motor Freighter with Ships Alongside
+  - type: Cargo
+    type_specific: Inland, Motor Freighter with Tanker
+  - type: Cargo
+    type_specific: Inland, Motor Tanker
+  - type: Cargo
+    type_specific: Inland, Motor Tanker, dry cargo as if liquid
+  - type: Cargo
+    type_specific: Inland, Motor Tanker, liquid cargo, type C
+  - type: Cargo
+    type_specific: Inland, Motor Tanker, liquid cargo, type N
+  - type: Cargo
+    type_specific: Inland, Object, not otherwise specified
+  - type: Cargo
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Cargo
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Cargo
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Cargo
+    type_specific: Inland, Pushboat, Single
+  - type: Cargo
+    type_specific: Inland, Pushtow, eigth cargo barges
+  - type: Cargo
+    type_specific: Inland, Pushtow, five cargo barges
+  - type: Cargo
+    type_specific: Inland, Pushtow, four cargo barges
+  - type: Cargo
+    type_specific: Inland, Pushtow, nine or more barges
+  - type: Cargo
+    type_specific: Inland, Pushtow, one cargo barge
+  - type: Cargo
+    type_specific: Inland, Pushtow, seven cargo barges
+  - type: Cargo
+    type_specific: Inland, Pushtow, six cargo barges
+  - type: Cargo
+    type_specific: Inland, Pushtow, three cargo barges
+  - type: Cargo
+    type_specific: Inland, Pushtow, two cargo barges
+  - type: Cargo
+    type_specific: Inland Ro-Ro Cargo Ship
+  - type: Cargo
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: Cargo
+    type_specific: Inland Supply Vessel
+  - type: Cargo
+    type_specific: Inland, Tankbarge, dry cargo as if liquid
+  - type: Cargo
+    type_specific: Inland Tanker
+  - type: Cargo
+    type_specific: Inland, Tug, assisting a vessel or combination
+  - type: Cargo
+    type_specific: Inland, Tug, Freighter
+  - type: Cargo
+    type_specific: Inland, Tug Freighter, coupled
+  - type: Cargo
+    type_specific: Inland, Tug, Freighter or Tanker, coupled
+  - type: Cargo
+    type_specific: Inland, Tug, single
+  - type: Cargo
+    type_specific: Inland, Unit Carrier maritime
+  - type: Cargo
+    type_specific: Inland, Unknown
+  - type: Cargo
+    type_specific: Landing Craft
+  - type: Cargo
+    type_specific: Limestone Carrier
+  - type: Cargo
+    type_specific: Livestock Carrier
+  - type: Cargo
+    type_specific: LNG Tanker
+  - type: Cargo
+    type_specific: Logistics Naval Vessel
+  - type: Cargo
+    type_specific: LPG Tanker
+  - type: Cargo
+    type_specific: Maintenance Platform
+  - type: Cargo
+    type_specific: Maintenance Vessel
+  - type: Cargo
+    type_specific: Mining Vessel
+  - type: Cargo
+    type_specific: Mooring Vessel
+  - type: Cargo
+    type_specific: Motor Hopper
+  - type: Cargo
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Cargo
+    type_specific: Museum Ship
+  - type: Cargo
+    type_specific: Naval Auxiliary Vessel
+  - type: Cargo
+    type_specific: Nuclear Fuel Carrier
+  - type: Cargo
+    type_specific: Obo Carrier
+  - type: Cargo
+    type_specific: Offshore Construction Jack Up
+  - type: Cargo
+    type_specific: Offshore Construction Vessel
+  - type: Cargo
+    type_specific: Offshore Supply Ship
+  - type: Cargo
+    type_specific: Oil or Chemical Tanker
+  - type: Cargo
+    type_specific: Oil Products Tanker
+  - type: Cargo
+    type_specific: Ore Carrier
+  - type: Cargo
+    type_specific: Ore or Oil Carrier
+  - type: Cargo
+    type_specific: Pallet Carrier
+  - type: Cargo
+    type_specific: Passenger Landing Craft
+  - type: Cargo
+    type_specific: Passenger or Cargo Ship
+  - type: Cargo
+    type_specific: Passenger Ship
+  - type: Cargo
+    type_specific: Patrol Vessel
+  - type: Cargo
+    type_specific: Pilot Ship
+  - type: Cargo
+    type_specific: Pipe Layer
+  - type: Cargo
+    type_specific: Platform
+  - type: Cargo
+    type_specific: Pollution Control Vessel
+  - type: Cargo
+    type_specific: Pontoon
+  - type: Cargo
+    type_specific: Powder Carrier
+  - type: Cargo
+    type_specific: Power Station Vessel
+  - type: Cargo
+    type_specific: Pusher Tug
+  - type: Cargo
+    type_specific: Rail or Vehicles Carrier
+  - type: Cargo
+    type_specific: Reefer
+  - type: Cargo
+    type_specific: Reefer or Containership
+  - type: Cargo
+    type_specific: Repair Ship
+  - type: Cargo
+    type_specific: Replenishment Vessel
+  - type: Cargo
+    type_specific: Research or Survey Vessel
+  - type: Cargo
+    type_specific: Ro-Ro Cargo
+  - type: Cargo
+    type_specific: Ro-Ro or Container Carrier
+  - type: Cargo
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Cargo
+    type_specific: Sailing Vessel
+  - type: Cargo
+    type_specific: Salvage or Rescue Vessel
+  - type: Cargo
+    type_specific: Sand Suction Dredger
+  - type: Cargo
+    type_specific: Self Discharging Bulk Carrier
+  - type: Cargo
+    type_specific: Special Vessel
+  - type: Cargo
+    type_specific: Standby Safety Vessel
+  - type: Cargo
+    type_specific: Suction Dredger
+  - type: Cargo
+    type_specific: Suction Hopper Dredger
+  - type: Cargo
+    type_specific: Supply Tender
+  - type: Cargo
+    type_specific: Supply Vessel
+  - type: Cargo
+    type_specific: Tender
+  - type: Cargo
+    type_specific: Timber Carrier
+  - type: Cargo
+    type_specific: Towing Vessel
+  - type: Cargo
+    type_specific: Trailing Suction Hopper Dredger
+  - type: Cargo
+    type_specific: Training Ship
+  - type: Cargo
+    type_specific: Trans Shipment Vessel
+  - type: Cargo
+    type_specific: Trawler
+  - type: Cargo
+    type_specific: Tug
+  - type: Cargo
+    type_specific: Tug or Supply Vessel
+  - type: Cargo
+    type_specific: Utility Vessel
+  - type: Cargo
+    type_specific: Vehicles Carrier
+  - type: Cargo
+    type_specific: Waste Disposal Vessel
+  - type: Cargo
+    type_specific: Water Tanker
+  - type: Cargo
+    type_specific: Well Stimulation Vessel
+  - type: Cargo
+    type_specific: Wood Chips Carrier
+  - type: Cargo
+    type_specific: Work Vessel
+  - type: Cargo
+    type_specific: Yacht
+  - type: Cargo - Hazard B
+    type_specific: Bulk Carrier
+  - type: Cargo - Hazard B
+    type_specific: Cabu Carrier
+  - type: Cargo - Hazard B
+    type_specific: Cargo - Hazard B
+  - type: Cargo - Hazard B
+    type_specific: Cement Carrier
+  - type: Cargo - Hazard B
+    type_specific: Container Ship
+  - type: Cargo - Hazard B
+    type_specific: Deck Cargo Ship
+  - type: Cargo - Hazard B
+    type_specific: General Cargo
+  - type: Cargo - Hazard B
+    type_specific: Inland, Container Vessel
+  - type: Cargo - Hazard B
+    type_specific: Inland, General Cargo maritime
+  - type: Cargo - Hazard B
+    type_specific: Inland, Motor Freighter
+  - type: Cargo - Hazard B
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Cargo - Hazard B
+    type_specific: Inland Supply Vessel
+  - type: Cargo - Hazard B
+    type_specific: Inland, Unknown
+  - type: Cargo - Hazard B
+    type_specific: Livestock Carrier
+  - type: Cargo - Hazard B
+    type_specific: Offshore Supply Ship
+  - type: Cargo - Hazard B
+    type_specific: Oil or Chemical Tanker
+  - type: Cargo - Hazard B
+    type_specific: Oil Products Tanker
+  - type: Cargo - Hazard B
+    type_specific: Ro-Ro Cargo
+  - type: "Cargo: Hazardous category A"
+    type_specific: "Cargo: Hazardous category A"
+  - type: "Cargo: Hazardous category A"
+    type_specific: Container
+  - type: "Cargo: Hazardous category B"
+    type_specific: "Cargo: Hazardous category B"
+  - type: "Cargo: Hazardous category C"
+    type_specific: "Cargo: Hazardous category C"
+  - type: "Cargo: Hazardous category D"
+    type_specific: "Cargo: Hazardous category D"
+  - type: Dive Ops
+    type_specific: Dive Ops
+  - type: Dive Vessel
+    type_specific: Anchor Handling Vessel
+  - type: Dive Vessel
+    type_specific: Buoy-Laying Vessel
+  - type: Dive Vessel
+    type_specific: Container Ship
+  - type: Dive Vessel
+    type_specific: Crane Ship
+  - type: Dive Vessel
+    type_specific: Crew Boat
+  - type: Dive Vessel
+    type_specific: Crude Oil Tanker
+  - type: Dive Vessel
+    type_specific: Dive Vessel
+  - type: Dive Vessel
+    type_specific: Diving Support Vessel
+  - type: Dive Vessel
+    type_specific: Fishery Patrol Vessel
+  - type: Dive Vessel
+    type_specific: Fishing Vessel
+  - type: Dive Vessel
+    type_specific: Heavy Load Carrier
+  - type: Dive Vessel
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Dive Vessel
+    type_specific: Inland, Motor Freighter
+  - type: Dive Vessel
+    type_specific: Inland, Pushtow, one cargo barge
+  - type: Dive Vessel
+    type_specific: Inland Tanker
+  - type: Dive Vessel
+    type_specific: Inland, Tug, single
+  - type: Dive Vessel
+    type_specific: Inland, Unknown
+  - type: Dive Vessel
+    type_specific: Motor Hopper
+  - type: Dive Vessel
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Dive Vessel
+    type_specific: Offshore Construction Vessel
+  - type: Dive Vessel
+    type_specific: Offshore Supply Ship
+  - type: Dive Vessel
+    type_specific: Oil Products Tanker
+  - type: Dive Vessel
+    type_specific: Passenger Ship
+  - type: Dive Vessel
+    type_specific: Pilot Ship
+  - type: Dive Vessel
+    type_specific: Pipe Layer
+  - type: Dive Vessel
+    type_specific: Platform
+  - type: Dive Vessel
+    type_specific: Pollution Control Vessel
+  - type: Dive Vessel
+    type_specific: Pontoon
+  - type: Dive Vessel
+    type_specific: Research or Survey Vessel
+  - type: Dive Vessel
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Dive Vessel
+    type_specific: Special Vessel
+  - type: Dive Vessel
+    type_specific: Standby Safety Vessel
+  - type: Dive Vessel
+    type_specific: Suction Dredger
+  - type: Dive Vessel
+    type_specific: Supply Vessel
+  - type: Dive Vessel
+    type_specific: Support Jack Up
+  - type: Dive Vessel
+    type_specific: Trawler
+  - type: Dive Vessel
+    type_specific: Tug
+  - type: Dive Vessel
+    type_specific: Tug or Supply Vessel
+  - type: Dive Vessel
+    type_specific: Utility Vessel
+  - type: Dive Vessel
+    type_specific: Work Vessel
+  - type: Dive Vessel
+    type_specific: Yacht
+  - type: Dredger
+    type_specific: Aggregates Carrier
+  - type: Dredger
+    type_specific: Anchor Handling Vessel
+  - type: Dredger
+    type_specific: Backhoe Dredger
+  - type: Dredger
+    type_specific: Bucket Dredger
+  - type: Dredger
+    type_specific: Bucket Dredger Pontoon
+  - type: Dredger
+    type_specific: Bucket Ladder Dredger
+  - type: Dredger
+    type_specific: Bulk Carrier
+  - type: Dredger
+    type_specific: Buoy-Laying Vessel
+  - type: Dredger
+    type_specific: Cable Layer
+  - type: Dredger
+    type_specific: Cargo Barge
+  - type: Dredger
+    type_specific: Container Ship
+  - type: Dredger
+    type_specific: Crane Ship
+  - type: Dredger
+    type_specific: Crew Boat
+  - type: Dredger
+    type_specific: Crude Oil Tanker
+  - type: Dredger
+    type_specific: Cutter Suction Dredger
+  - type: Dredger
+    type_specific: Deck Cargo Pontoon
+  - type: Dredger
+    type_specific: Deck Cargo Ship
+  - type: Dredger
+    type_specific: Dredger
+  - type: Dredger
+    type_specific: Drilling Rig
+  - type: Dredger
+    type_specific: Drill Ship
+  - type: Dredger
+    type_specific: Fishery Patrol Vessel
+  - type: Dredger
+    type_specific: Fishing Vessel
+  - type: Dredger
+    type_specific: Floating Crane
+  - type: Dredger
+    type_specific: Floating Storage or Production
+  - type: Dredger
+    type_specific: General Cargo
+  - type: Dredger
+    type_specific: Grab Dredger
+  - type: Dredger
+    type_specific: Grab Dredger Pontoon
+  - type: Dredger
+    type_specific: Grab Hopper Dredger
+  - type: Dredger
+    type_specific: Heavy Lift Vessel
+  - type: Dredger
+    type_specific: Heavy Load Carrier
+  - type: Dredger
+    type_specific: Hopper Barge
+  - type: Dredger
+    type_specific: Hopper Dredger
+  - type: Dredger
+    type_specific: Inland Dredger
+  - type: Dredger
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Dredger
+    type_specific: Inland, Motor Freighter
+  - type: Dredger
+    type_specific: Inland, Motor Tanker
+  - type: Dredger
+    type_specific: Inland, Object, Towed, not otherwise specified
+  - type: Dredger
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Dredger
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Dredger
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Dredger
+    type_specific: Inland, Pushtow, one cargo barge
+  - type: Dredger
+    type_specific: Inland, Pushtow, two cargo barges
+  - type: Dredger
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: Dredger
+    type_specific: Inland, Tug Freighter, coupled
+  - type: Dredger
+    type_specific: Inland, Tug, single
+  - type: Dredger
+    type_specific: Inland, Unknown
+  - type: Dredger
+    type_specific: Landing Craft
+  - type: Dredger
+    type_specific: Mining Vessel
+  - type: Dredger
+    type_specific: Motor Hopper
+  - type: Dredger
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Dredger
+    type_specific: Offshore Construction Vessel
+  - type: Dredger
+    type_specific: Offshore Supply Ship
+  - type: Dredger
+    type_specific: Oil or Chemical Tanker
+  - type: Dredger
+    type_specific: Passenger Ship
+  - type: Dredger
+    type_specific: Pipe Burying Vessel
+  - type: Dredger
+    type_specific: Pipe Layer
+  - type: Dredger
+    type_specific: Platform
+  - type: Dredger
+    type_specific: Pollution Control Vessel
+  - type: Dredger
+    type_specific: Pontoon
+  - type: Dredger
+    type_specific: Pusher Tug
+  - type: Dredger
+    type_specific: Reefer
+  - type: Dredger
+    type_specific: Research or Survey Vessel
+  - type: Dredger
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Dredger
+    type_specific: Salvage or Rescue Vessel
+  - type: Dredger
+    type_specific: Special Vessel
+  - type: Dredger
+    type_specific: Standby Safety Vessel
+  - type: Dredger
+    type_specific: Stone Carrier
+  - type: Dredger
+    type_specific: Suction Dredger
+  - type: Dredger
+    type_specific: Suction Hopper Dredger
+  - type: Dredger
+    type_specific: Supply Vessel
+  - type: Dredger
+    type_specific: Support Jack Up
+  - type: Dredger
+    type_specific: Tender
+  - type: Dredger
+    type_specific: Trailing Suction Dredger
+  - type: Dredger
+    type_specific: Trailing Suction Hopper Dredger
+  - type: Dredger
+    type_specific: Trawler
+  - type: Dredger
+    type_specific: Trenching Support Vessel
+  - type: Dredger
+    type_specific: Tug
+  - type: Dredger
+    type_specific: Tug or Supply Vessel
+  - type: Dredger
+    type_specific: Utility Vessel
+  - type: Dredger
+    type_specific: Water Jet Dredging Pontoon
+  - type: Dredger
+    type_specific: Work Vessel
+  - type: Fishing
+    type_specific: Accommodation Ship
+  - type: Fishing
+    type_specific: Accommodation Vessel
+  - type: Fishing
+    type_specific: Aggregates Carrier
+  - type: Fishing
+    type_specific: Bulk Carrier
+  - type: Fishing
+    type_specific: Bunkering Tanker
+  - type: Fishing
+    type_specific: Buoy-Laying Vessel
+  - type: Fishing
+    type_specific: Container Ship
+  - type: Fishing
+    type_specific: Crane Ship
+  - type: Fishing
+    type_specific: Deck Cargo Ship
+  - type: Fishing
+    type_specific: Diving Support Vessel
+  - type: Fishing
+    type_specific: Drilling Rig
+  - type: Fishing
+    type_specific: Factory Trawler
+  - type: Fishing
+    type_specific: Fire Fighting Vessel
+  - type: Fishing
+    type_specific: Fish Carrier
+  - type: Fishing
+    type_specific: Fishery Patrol Vessel
+  - type: Fishing
+    type_specific: Fishery Research Vessel
+  - type: Fishing
+    type_specific: Fishery Support Vessel
+  - type: Fishing
+    type_specific: Fish Factory
+  - type: Fishing
+    type_specific: Fishing
+  - type: Fishing
+    type_specific: Fishing Vessel
+  - type: Fishing
+    type_specific: Floating Crane
+  - type: Fishing
+    type_specific: General Cargo
+  - type: Fishing
+    type_specific: Hopper Dredger
+  - type: Fishing
+    type_specific: Hospital Ship
+  - type: Fishing
+    type_specific: Inland, Cruise Ship
+  - type: Fishing
+    type_specific: Inland, Ferry
+  - type: Fishing
+    type_specific: Inland, Fishing Boat
+  - type: Fishing
+    type_specific: Inland, Motor Freighter
+  - type: Fishing
+    type_specific: Inland, Motor Freighter Pushing Freighter(s)
+  - type: Fishing
+    type_specific: Inland, Motor Tanker
+  - type: Fishing
+    type_specific: Inland, Motor Tanker, liquid cargo, type C
+  - type: Fishing
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Fishing
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Fishing
+    type_specific: Inland, Unknown
+  - type: Fishing
+    type_specific: Kelp Dredger
+  - type: Fishing
+    type_specific: Logistics Naval Vessel
+  - type: Fishing
+    type_specific: LPG Tanker
+  - type: Fishing
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Fishing
+    type_specific: Offshore Supply Ship
+  - type: Fishing
+    type_specific: Oil or Chemical Tanker
+  - type: Fishing
+    type_specific: Oil Products
+  - type: Fishing
+    type_specific: Oil Products Tanker
+  - type: Fishing
+    type_specific: Passenger Ship
+  - type: Fishing
+    type_specific: Patrol Vessel
+  - type: Fishing
+    type_specific: Pearl Shells Carrier
+  - type: Fishing
+    type_specific: Pipe Layer
+  - type: Fishing
+    type_specific: Platform
+  - type: Fishing
+    type_specific: Pollution Control Vessel
+  - type: Fishing
+    type_specific: Reefer
+  - type: Fishing
+    type_specific: Research or Survey Vessel
+  - type: Fishing
+    type_specific: Ro-Ro Cargo
+  - type: Fishing
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Fishing
+    type_specific: Sailing Vessel
+  - type: Fishing
+    type_specific: Salvage or Rescue Vessel
+  - type: Fishing
+    type_specific: Sealer
+  - type: Fishing
+    type_specific: Self Discharging Bulk Carrier
+  - type: Fishing
+    type_specific: Special Vessel
+  - type: Fishing
+    type_specific: Standby Safety Vessel
+  - type: Fishing
+    type_specific: Supply Tender
+  - type: Fishing
+    type_specific: Supply Vessel
+  - type: Fishing
+    type_specific: Training Ship
+  - type: Fishing
+    type_specific: Trawler
+  - type: Fishing
+    type_specific: Tug
+  - type: Fishing
+    type_specific: Tug or Supply Vessel
+  - type: Fishing
+    type_specific: Utility Vessel
+  - type: Fishing
+    type_specific: Yacht
+  - type: High Speed Craft
+    type_specific: Air Cushion Patrol Vessel
+  - type: High Speed Craft
+    type_specific: Bulk Carrier
+  - type: High Speed Craft
+    type_specific: Container Ship
+  - type: High Speed Craft
+    type_specific: Crane Ship
+  - type: High Speed Craft
+    type_specific: Crew Boat
+  - type: High Speed Craft
+    type_specific: Crude Oil Tanker
+  - type: High Speed Craft
+    type_specific: Drilling Jack Up
+  - type: High Speed Craft
+    type_specific: Fire Fighting Vessel
+  - type: High Speed Craft
+    type_specific: Fish Carrier
+  - type: High Speed Craft
+    type_specific: Fishery Patrol Vessel
+  - type: High Speed Craft
+    type_specific: Fishery Research Vessel
+  - type: High Speed Craft
+    type_specific: Fishing Vessel
+  - type: High Speed Craft
+    type_specific: Floating Storage or Production
+  - type: High Speed Craft
+    type_specific: General Cargo
+  - type: High Speed Craft
+    type_specific: Heavy Load Carrier
+  - type: High Speed Craft
+    type_specific: High Speed Craft
+  - type: High Speed Craft
+    type_specific: Hopper Dredger
+  - type: High Speed Craft
+    type_specific: Hovercraft
+  - type: High Speed Craft
+    type_specific: Hydrofoil
+  - type: High Speed Craft
+    type_specific: Inland, Motor Freighter
+  - type: High Speed Craft
+    type_specific: Inland, Unknown
+  - type: High Speed Craft
+    type_specific: Landing Craft
+  - type: High Speed Craft
+    type_specific: LNG Tanker
+  - type: High Speed Craft
+    type_specific: Logistics Naval Vessel
+  - type: High Speed Craft
+    type_specific: Multi Purpose Offshore Vessel
+  - type: High Speed Craft
+    type_specific: Naval Craft
+  - type: High Speed Craft
+    type_specific: Naval Patrol Vessel
+  - type: High Speed Craft
+    type_specific: Offshore Supply Ship
+  - type: High Speed Craft
+    type_specific: Oil or Chemical Tanker
+  - type: High Speed Craft
+    type_specific: Oil Products Tanker
+  - type: High Speed Craft
+    type_specific: Patrol Vessel
+  - type: High Speed Craft
+    type_specific: Pilot Ship
+  - type: High Speed Craft
+    type_specific: Platform
+  - type: High Speed Craft
+    type_specific: Pollution Control Vessel
+  - type: High Speed Craft
+    type_specific: Pusher Tug
+  - type: High Speed Craft
+    type_specific: Research or Survey Vessel
+  - type: High Speed Craft
+    type_specific: Ro-Ro Cargo
+  - type: High Speed Craft
+    type_specific: Special Vessel
+  - type: High Speed Craft
+    type_specific: Supply Vessel
+  - type: High Speed Craft
+    type_specific: Tanker
+  - type: High Speed Craft
+    type_specific: Tender
+  - type: High Speed Craft
+    type_specific: Towing Vessel
+  - type: High Speed Craft
+    type_specific: Trawler
+  - type: High Speed Craft
+    type_specific: Tug
+  - type: High Speed Craft
+    type_specific: Tug or Supply Vessel
+  - type: High Speed Craft
+    type_specific: Utility Vessel
+  - type: High Speed Craft
+    type_specific: Work Vessel
+  - type: High Speed Craft
+    type_specific: Yacht
+  - type: HSC
+    type_specific: HSC
+  - type: HSC
+    type_specific: Hydrofoil
+  - type: Isolated Danger
+    type_specific: Container Ship
+  - type: Isolated Danger
+    type_specific: Crew Boat
+  - type: Isolated Danger
+    type_specific: Fish Carrier
+  - type: Isolated Danger
+    type_specific: Fishing Vessel
+  - type: Isolated Danger
+    type_specific: General Cargo
+  - type: Isolated Danger
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Isolated Danger
+    type_specific: Inland, Unknown
+  - type: Isolated Danger
+    type_specific: Isolated Danger
+  - type: Isolated Danger
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Isolated Danger
+    type_specific: Offshore Supply Ship
+  - type: Isolated Danger
+    type_specific: Passenger Ship
+  - type: Isolated Danger
+    type_specific: Research or Survey Vessel
+  - type: Isolated Danger
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Isolated Danger
+    type_specific: Salvage or Rescue Vessel
+  - type: Isolated Danger
+    type_specific: Special Vessel
+  - type: Isolated Danger
+    type_specific: Trawler
+  - type: Isolated Danger
+    type_specific: Tug
+  - type: Isolated Danger
+    type_specific: Whaler
+  - type: Isolated Danger
+    type_specific: Yacht
+  - type: Law Enforce
+    type_specific: Bulk Carrier
+  - type: Law Enforce
+    type_specific: Buoy-Laying Vessel
+  - type: Law Enforce
+    type_specific: Crew Boat
+  - type: Law Enforce
+    type_specific: Fire Fighting Vessel
+  - type: Law Enforce
+    type_specific: Fishery Patrol Vessel
+  - type: Law Enforce
+    type_specific: Fishing Vessel
+  - type: Law Enforce
+    type_specific: General Cargo
+  - type: Law Enforce
+    type_specific: Icebreaker
+  - type: Law Enforce
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Law Enforce
+    type_specific: Inland, Motor Freighter
+  - type: Law Enforce
+    type_specific: Inland, Pushboat, Single
+  - type: Law Enforce
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: Law Enforce
+    type_specific: Inland Supply Vessel
+  - type: Law Enforce
+    type_specific: Inland, Tug, assisting a vessel or combination
+  - type: Law Enforce
+    type_specific: Inland, Unknown
+  - type: Law Enforce
+    type_specific: Landing Craft
+  - type: Law Enforce
+    type_specific: Law Enforce
+  - type: Law Enforce
+    type_specific: Motor Hopper
+  - type: Law Enforce
+    type_specific: Offshore Supply Ship
+  - type: Law Enforce
+    type_specific: Oil or Chemical Tanker
+  - type: Law Enforce
+    type_specific: Passenger or Cargo Ship
+  - type: Law Enforce
+    type_specific: Passenger Ship
+  - type: Law Enforce
+    type_specific: Patrol Vessel
+  - type: Law Enforce
+    type_specific: Pilot Ship
+  - type: Law Enforce
+    type_specific: Pollution Control Vessel
+  - type: Law Enforce
+    type_specific: Research or Survey Vessel
+  - type: Law Enforce
+    type_specific: Salvage or Rescue Vessel
+  - type: Law Enforce
+    type_specific: Special Vessel
+  - type: Law Enforce
+    type_specific: Supply Vessel
+  - type: Law Enforce
+    type_specific: Tender
+  - type: Law Enforce
+    type_specific: Towing Vessel
+  - type: Law Enforce
+    type_specific: Training Ship
+  - type: Law Enforce
+    type_specific: Tug
+  - type: Law Enforce
+    type_specific: Tug or Supply Vessel
+  - type: Law Enforce
+    type_specific: Utility Vessel
+  - type: Law Enforce
+    type_specific: Work Vessel
+  - type: Law Enforcement
+    type_specific: Law Enforcement
+  - type: Leading Light Front
+    type_specific: General Cargo
+  - type: Leading Light Front
+    type_specific: Leading Light Front
+  - type: Leading Light Front
+    type_specific: Pusher Tug
+  - type: Leading Light Rear
+    type_specific: Anchor Handling Vessel
+  - type: Leading Light Rear
+    type_specific: General Cargo
+  - type: Leading Light Rear
+    type_specific: Landing Craft
+  - type: Leading Light Rear
+    type_specific: Leading Light Rear
+  - type: Leading Light Rear
+    type_specific: Ro-Ro Cargo
+  - type: Light Vessel
+    type_specific: General Cargo
+  - type: Light Vessel
+    type_specific: Light Vessel
+  - type: Light, without Sectors
+    type_specific: Crew Boat
+  - type: Light, without Sectors
+    type_specific: Fish Factory
+  - type: Light, without Sectors
+    type_specific: Light, without Sectors
+  - type: Light, without Sectors
+    type_specific: Offshore Supply Ship
+  - type: Light, without Sectors
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Light, with Sectors
+    type_specific: General Cargo
+  - type: Light, with Sectors
+    type_specific: Landing Craft
+  - type: Light, with Sectors
+    type_specific: Light, with Sectors
+  - type: Light, with Sectors
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Local Vessel
+    type_specific: Anchor Handling Vessel
+  - type: Local Vessel
+    type_specific: Articulated Pusher Tug
+  - type: Local Vessel
+    type_specific: Buoy-Laying Vessel
+  - type: Local Vessel
+    type_specific: Crane Ship
+  - type: Local Vessel
+    type_specific: Crew Boat
+  - type: Local Vessel
+    type_specific: Drilling Jack Up
+  - type: Local Vessel
+    type_specific: Drilling Rig
+  - type: Local Vessel
+    type_specific: Fishery Patrol Vessel
+  - type: Local Vessel
+    type_specific: Fishing Vessel
+  - type: Local Vessel
+    type_specific: General Cargo
+  - type: Local Vessel
+    type_specific: Inland Supply Vessel
+  - type: Local Vessel
+    type_specific: Inland, Tug, one or more tows
+  - type: Local Vessel
+    type_specific: Inland, Unknown
+  - type: Local Vessel
+    type_specific: Landing Craft
+  - type: Local Vessel
+    type_specific: Local Vessel
+  - type: Local Vessel
+    type_specific: LPG Tanker
+  - type: Local Vessel
+    type_specific: Motor Hopper
+  - type: Local Vessel
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Local Vessel
+    type_specific: Offshore Construction Jack Up
+  - type: Local Vessel
+    type_specific: Offshore Supply Ship
+  - type: Local Vessel
+    type_specific: Passenger or Cargo Ship
+  - type: Local Vessel
+    type_specific: Passenger Ship
+  - type: Local Vessel
+    type_specific: Patrol Vessel
+  - type: Local Vessel
+    type_specific: Platform
+  - type: Local Vessel
+    type_specific: Pusher Tug
+  - type: Local Vessel
+    type_specific: Reefer
+  - type: Local Vessel
+    type_specific: Research or Survey Vessel
+  - type: Local Vessel
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Local Vessel
+    type_specific: Special Vessel
+  - type: Local Vessel
+    type_specific: Standby Safety Vessel
+  - type: Local Vessel
+    type_specific: Tender
+  - type: Local Vessel
+    type_specific: Towing Vessel
+  - type: Local Vessel
+    type_specific: Training Ship
+  - type: Local Vessel
+    type_specific: Tug
+  - type: Local Vessel
+    type_specific: Utility Vessel
+  - type: Local Vessel
+    type_specific: Work Vessel
+  - type: Local Vessel
+    type_specific: Yacht
+  - type: Manned VTS
+    type_specific: Inland, Cruise Ship
+  - type: Manned VTS
+    type_specific: Inland, Motor Freighter
+  - type: Manned VTS
+    type_specific: Inland, Motor Tanker
+  - type: Manned VTS
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Manned VTS
+    type_specific: Inland, Tug, assisting a vessel or combination
+  - type: Manned VTS
+    type_specific: Manned VTS
+  - type: Medical Trans
+    type_specific: Exhibition Ship
+  - type: Medical Trans
+    type_specific: Fish Carrier
+  - type: Medical Trans
+    type_specific: Fishing Vessel
+  - type: Medical Trans
+    type_specific: General Cargo
+  - type: Medical Trans
+    type_specific: Hospital Ship
+  - type: Medical Trans
+    type_specific: Inland Passenger Ship
+  - type: Medical Trans
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Medical Trans
+    type_specific: Inland, Red Cross Ship
+  - type: Medical Trans
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: Medical Trans
+    type_specific: Medical Trans
+  - type: Medical Trans
+    type_specific: Passenger Ship
+  - type: Medical Trans
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Medical Trans
+    type_specific: Salvage or Rescue Vessel
+  - type: Medical Trans
+    type_specific: Yacht
+  - type: Military Ops
+    type_specific: Anchor Handling Vessel
+  - type: Military Ops
+    type_specific: Buoy-Laying Vessel
+  - type: Military Ops
+    type_specific: Combat Vessel
+  - type: Military Ops
+    type_specific: Command Vessel
+  - type: Military Ops
+    type_specific: Crew Boat
+  - type: Military Ops
+    type_specific: Diving Support Vessel
+  - type: Military Ops
+    type_specific: Fish Carrier
+  - type: Military Ops
+    type_specific: Fishery Patrol Vessel
+  - type: Military Ops
+    type_specific: Fishing Vessel
+  - type: Military Ops
+    type_specific: General Cargo
+  - type: Military Ops
+    type_specific: Hopper Barge
+  - type: Military Ops
+    type_specific: Icebreaker
+  - type: Military Ops
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Military Ops
+    type_specific: Inland, Pushboat, Single
+  - type: Military Ops
+    type_specific: Inland, Unknown
+  - type: Military Ops
+    type_specific: Landing Craft
+  - type: Military Ops
+    type_specific: Logistics Naval Vessel
+  - type: Military Ops
+    type_specific: Military Ops
+  - type: Military Ops
+    type_specific: Mine Hunter
+  - type: Military Ops
+    type_specific: Minesweeper
+  - type: Military Ops
+    type_specific: Naval Craft
+  - type: Military Ops
+    type_specific: Naval or Naval Auxiliary Vessel
+  - type: Military Ops
+    type_specific: Naval Patrol Vessel
+  - type: Military Ops
+    type_specific: Naval Research Vessel
+  - type: Military Ops
+    type_specific: Naval Salvage Vessel
+  - type: Military Ops
+    type_specific: Offshore Supply Ship
+  - type: Military Ops
+    type_specific: Oil Products Tanker
+  - type: Military Ops
+    type_specific: Passenger Ship
+  - type: Military Ops
+    type_specific: Patrol Vessel
+  - type: Military Ops
+    type_specific: Pollution Control Vessel
+  - type: Military Ops
+    type_specific: Replenishment Vessel
+  - type: Military Ops
+    type_specific: Research or Survey Vessel
+  - type: Military Ops
+    type_specific: Ro-Ro or Container Carrier
+  - type: Military Ops
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Military Ops
+    type_specific: Sailing Vessel
+  - type: Military Ops
+    type_specific: Salvage or Rescue Vessel
+  - type: Military Ops
+    type_specific: Special Vessel
+  - type: Military Ops
+    type_specific: Supply Vessel
+  - type: Military Ops
+    type_specific: Torpedo Recovery Vessel
+  - type: Military Ops
+    type_specific: Training Ship
+  - type: Military Ops
+    type_specific: Trawler
+  - type: Military Ops
+    type_specific: Troopship
+  - type: Military Ops
+    type_specific: Tug
+  - type: Military Ops
+    type_specific: Tug or Supply Vessel
+  - type: Military Ops
+    type_specific: Utility Vessel
+  - type: Military Ops
+    type_specific: Vehicles Carrier
+  - type: Military Ops
+    type_specific: Yacht
+  - type: Navigation Aid
+    type_specific: Chemical Tanker
+  - type: Navigation Aid
+    type_specific: Diving Support Vessel
+  - type: Navigation Aid
+    type_specific: Fire Fighting Vessel
+  - type: Navigation Aid
+    type_specific: Fishing Vessel
+  - type: Navigation Aid
+    type_specific: Landing Craft
+  - type: Navigation Aid
+    type_specific: Navigation Aid
+  - type: Navigation Aid
+    type_specific: Offshore Supply Ship
+  - type: Navigation Aid
+    type_specific: Oil or Chemical Tanker
+  - type: Navigation Aid
+    type_specific: Tug
+  - type: OffShore Structure
+    type_specific: Crane Ship
+  - type: OffShore Structure
+    type_specific: Drilling Jack Up
+  - type: OffShore Structure
+    type_specific: Inland, Unknown
+  - type: OffShore Structure
+    type_specific: OffShore Structure
+  - type: OffShore Structure
+    type_specific: Pontoon
+  - type: Other
+    type_specific: Accommodation Barge
+  - type: Other
+    type_specific: Accommodation Jack Up
+  - type: Other
+    type_specific: Accommodation Platform
+  - type: Other
+    type_specific: Accommodation Ship
+  - type: Other
+    type_specific: Accommodation Vessel
+  - type: Other
+    type_specific: Aggregates Carrier
+  - type: Other
+    type_specific: Anchor Handling Vessel
+  - type: Other
+    type_specific: Asphalt or Bitumen Tanker
+  - type: Other
+    type_specific: Barge Carrier
+  - type: Other
+    type_specific: Bulk Carrier
+  - type: Other
+    type_specific: Bunkering Tanker
+  - type: Other
+    type_specific: Buoy-Laying Vessel
+  - type: Other
+    type_specific: Cable Layer
+  - type: Other
+    type_specific: Cargo
+  - type: Other
+    type_specific: Cargo Barge
+  - type: Other
+    type_specific: Cargo or Containership
+  - type: Other
+    type_specific: Cement Carrier
+  - type: Other
+    type_specific: Chemical Tanker
+  - type: Other
+    type_specific: Combat Vessel
+  - type: Other
+    type_specific: Construction Support Vessel
+  - type: Other
+    type_specific: Container Ship
+  - type: Other
+    type_specific: Crane Barge
+  - type: Other
+    type_specific: Crane Ship
+  - type: Other
+    type_specific: Crew Boat
+  - type: Other
+    type_specific: Crude Oil Tanker
+  - type: Other
+    type_specific: Cutter Suction Dredger
+  - type: Other
+    type_specific: Deck Cargo Pontoon
+  - type: Other
+    type_specific: Deck Cargo Ship
+  - type: Other
+    type_specific: Diving Support Platform
+  - type: Other
+    type_specific: Diving Support Vessel
+  - type: Other
+    type_specific: Dredger
+  - type: Other
+    type_specific: Dredging Pontoon
+  - type: Other
+    type_specific: Drill Barge
+  - type: Other
+    type_specific: Drilling Jack Up
+  - type: Other
+    type_specific: Drilling Rig
+  - type: Other
+    type_specific: Drill Ship
+  - type: Other
+    type_specific: Exhibition Ship
+  - type: Other
+    type_specific: Factory Trawler
+  - type: Other
+    type_specific: Fire Fighting Vessel
+  - type: Other
+    type_specific: Fish Carrier
+  - type: Other
+    type_specific: Fishery Patrol Vessel
+  - type: Other
+    type_specific: Fishery Research Vessel
+  - type: Other
+    type_specific: Fishery Support Vessel
+  - type: Other
+    type_specific: Fish Factory
+  - type: Other
+    type_specific: Fishing Vessel
+  - type: Other
+    type_specific: Floating Crane
+  - type: Other
+    type_specific: Floating Sheerleg
+  - type: Other
+    type_specific: Floating Storage or Production
+  - type: Other
+    type_specific: Fruit Juice Tanker
+  - type: Other
+    type_specific: General Cargo
+  - type: Other
+    type_specific: Grab Dredger
+  - type: Other
+    type_specific: Heavy Lift Vessel
+  - type: Other
+    type_specific: Heavy Load Carrier
+  - type: Other
+    type_specific: Hopper Barge
+  - type: Other
+    type_specific: Hopper Dredger
+  - type: Other
+    type_specific: Hydrofoil
+  - type: Other
+    type_specific: Icebreaker
+  - type: Other
+    type_specific: Inland, Bunkership
+  - type: Other
+    type_specific: Inland Cargo
+  - type: Other
+    type_specific: Inland, Container Vessel
+  - type: Other
+    type_specific: Inland, Cruise Ship
+  - type: Other
+    type_specific: Inland Dredger
+  - type: Other
+    type_specific: Inland, Fast Ship
+  - type: Other
+    type_specific: Inland, Ferry
+  - type: Other
+    type_specific: Inland, Freightbarge
+  - type: Other
+    type_specific: Inland, Gas Tanker
+  - type: Other
+    type_specific: Inland, General Cargo maritime
+  - type: Other
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Other
+    type_specific: Inland, Motor Freighter
+  - type: Other
+    type_specific: Inland, Motor Freighter Pushing Freighter(s)
+  - type: Other
+    type_specific: Inland, Motor Freighter, Tug
+  - type: Other
+    type_specific: Inland, Motor Tanker
+  - type: Other
+    type_specific: Inland, Motor Tanker, liquid cargo, type C
+  - type: Other
+    type_specific: Inland, Motor Tanker, liquid cargo, type N
+  - type: Other
+    type_specific: Inland, Object, not otherwise specified
+  - type: Other
+    type_specific: Inland, Object, Towed, not otherwise specified
+  - type: Other
+    type_specific: Inland Passenger Ship
+  - type: Other
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Other
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Other
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Other
+    type_specific: Inland, Pushboat, Single
+  - type: Other
+    type_specific: Inland, Pushtow, four cargo barges
+  - type: Other
+    type_specific: Inland, Pushtow, one cargo barge
+  - type: Other
+    type_specific: Inland, Pushtow, one tank or gas barge
+  - type: Other
+    type_specific: Inland, Pushtow, seven cargo barges
+  - type: Other
+    type_specific: Inland, Pushtow, six cargo barges
+  - type: Other
+    type_specific: Inland, Pushtow, two cargo barges
+  - type: Other
+    type_specific: Inland Ro-Ro Cargo Ship
+  - type: Other
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: Other
+    type_specific: Inland Supply Vessel
+  - type: Other
+    type_specific: Inland, Tankbarge
+  - type: Other
+    type_specific: Inland, Tankbarge, dry cargo as if liquid
+  - type: Other
+    type_specific: Inland, Tankbarge, Gas
+  - type: Other
+    type_specific: Inland, Tankbarge, liquid cargo, type C
+  - type: Other
+    type_specific: Inland, Tankbarge, liquid cargo, type N
+  - type: Other
+    type_specific: Inland Tanker
+  - type: Other
+    type_specific: Inland, Tanker
+  - type: Other
+    type_specific: Inland Tug
+  - type: Other
+    type_specific: Inland, Tug, assisting a vessel or combination
+  - type: Other
+    type_specific: Inland, Tug, Freighter
+  - type: Other
+    type_specific: Inland, Tug Freighter, coupled
+  - type: Other
+    type_specific: Inland, Tug, one or more tows
+  - type: Other
+    type_specific: Inland, Tug, single
+  - type: Other
+    type_specific: Inland, Unknown
+  - type: Other
+    type_specific: Landing Craft
+  - type: Other
+    type_specific: Livestock Carrier
+  - type: Other
+    type_specific: LNG Tanker
+  - type: Other
+    type_specific: Logistics Naval Vessel
+  - type: Other
+    type_specific: LPG Tanker
+  - type: Other
+    type_specific: Maintenance Platform
+  - type: Other
+    type_specific: Mining Vessel
+  - type: Other
+    type_specific: Mooring Vessel
+  - type: Other
+    type_specific: Motor Hopper
+  - type: Other
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Other
+    type_specific: Museum Ship
+  - type: Other
+    type_specific: Naval or Naval Auxiliary Vessel
+  - type: Other
+    type_specific: Naval Research Vessel
+  - type: Other
+    type_specific: Nuclear Fuel Carrier
+  - type: Other
+    type_specific: Offshore Construction Jack Up
+  - type: Other
+    type_specific: Offshore Construction Vessel
+  - type: Other
+    type_specific: Offshore Safety Vessel
+  - type: Other
+    type_specific: Offshore Supply Ship
+  - type: Other
+    type_specific: Oil or Chemical Tanker
+  - type: Other
+    type_specific: Oil Products Tanker
+  - type: Other
+    type_specific: Ore Carrier
+  - type: Other
+    type_specific: Ore or Oil Carrier
+  - type: Other
+    type_specific: Other
+  - type: Other
+    type_specific: Passenger Landing Craft
+  - type: Other
+    type_specific: Passenger or Cargo Ship
+  - type: Other
+    type_specific: Passenger Ship
+  - type: Other
+    type_specific: Patrol Vessel
+  - type: Other
+    type_specific: Pile Driving Vessel
+  - type: Other
+    type_specific: Pilot Ship
+  - type: Other
+    type_specific: Pipe Burying Vessel
+  - type: Other
+    type_specific: Pipelay Crane Vessel
+  - type: Other
+    type_specific: Pipe Layer
+  - type: Other
+    type_specific: Pipe Layer Platform
+  - type: Other
+    type_specific: Platform
+  - type: Other
+    type_specific: Pollution Control Vessel
+  - type: Other
+    type_specific: Pontoon
+  - type: Other
+    type_specific: Power Station Vessel
+  - type: Other
+    type_specific: Production Testing Vessel
+  - type: Other
+    type_specific: Pusher Tug
+  - type: Other
+    type_specific: Rail or Vehicles Carrier
+  - type: Other
+    type_specific: Reefer
+  - type: Other
+    type_specific: Reefer or Containership
+  - type: Other
+    type_specific: Repair Ship
+  - type: Other
+    type_specific: Replenishment Vessel
+  - type: Other
+    type_specific: Research or Survey Vessel
+  - type: Other
+    type_specific: Ro-Ro Cargo
+  - type: Other
+    type_specific: Ro-Ro or Container Carrier
+  - type: Other
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Other
+    type_specific: Sailing Vessel
+  - type: Other
+    type_specific: Salvage or Rescue Vessel
+  - type: Other
+    type_specific: Shuttle Tanker
+  - type: Other
+    type_specific: Special Vessel
+  - type: Other
+    type_specific: Standby Safety Vessel
+  - type: Other
+    type_specific: Suction Dredger
+  - type: Other
+    type_specific: Suction Hopper Dredger
+  - type: Other
+    type_specific: Supply Jack Up
+  - type: Other
+    type_specific: Supply Tender
+  - type: Other
+    type_specific: Supply Vessel
+  - type: Other
+    type_specific: Support Jack Up
+  - type: Other
+    type_specific: Tank Barge
+  - type: Other
+    type_specific: Tender
+  - type: Other
+    type_specific: Towing Vessel
+  - type: Other
+    type_specific: Trailing Suction Hopper Dredger
+  - type: Other
+    type_specific: Training Ship
+  - type: Other
+    type_specific: Trans Shipment Barge
+  - type: Other
+    type_specific: Trans Shipment Vessel
+  - type: Other
+    type_specific: Trawler
+  - type: Other
+    type_specific: Trenching Support Vessel
+  - type: Other
+    type_specific: Tug
+  - type: Other
+    type_specific: Tug or Ice Breaker
+  - type: Other
+    type_specific: Tug or Supply Vessel
+  - type: Other
+    type_specific: Utility Vessel
+  - type: Other
+    type_specific: Vehicles Carrier
+  - type: Other
+    type_specific: Waste Disposal Vessel
+  - type: Other
+    type_specific: Water Jet Dredging Pontoon
+  - type: Other
+    type_specific: Water Tanker
+  - type: Other
+    type_specific: Well Stimulation Vessel
+  - type: Other
+    type_specific: Whaler
+  - type: Other
+    type_specific: Wine Tanker
+  - type: Other
+    type_specific: Wood Chips Carrier
+  - type: Other
+    type_specific: Work Pontoon
+  - type: Other
+    type_specific: Work Vessel
+  - type: Other
+    type_specific: Yacht
+  - type: Passenger
+    type_specific: Accommodation Barge
+  - type: Passenger
+    type_specific: Accommodation Ship
+  - type: Passenger
+    type_specific: Accommodation Vessel
+  - type: Passenger
+    type_specific: Aggregates Carrier
+  - type: Passenger
+    type_specific: Bulk Carrier
+  - type: Passenger
+    type_specific: Bunkering Tanker
+  - type: Passenger
+    type_specific: Cargo Barge
+  - type: Passenger
+    type_specific: Chemical Tanker
+  - type: Passenger
+    type_specific: Container Ship
+  - type: Passenger
+    type_specific: Crew Boat
+  - type: Passenger
+    type_specific: Deck Cargo Ship
+  - type: Passenger
+    type_specific: Drill Barge
+  - type: Passenger
+    type_specific: Drilling Jack Up
+  - type: Passenger
+    type_specific: Drill Ship
+  - type: Passenger
+    type_specific: Exhibition Ship
+  - type: Passenger
+    type_specific: Factory Trawler
+  - type: Passenger
+    type_specific: Fire Fighting Vessel
+  - type: Passenger
+    type_specific: Fish Carrier
+  - type: Passenger
+    type_specific: Fishing Vessel
+  - type: Passenger
+    type_specific: Floating Storage or Production
+  - type: Passenger
+    type_specific: General Cargo
+  - type: Passenger
+    type_specific: Grab Dredger
+  - type: Passenger
+    type_specific: Hospital Ship
+  - type: Passenger
+    type_specific: Hydrofoil
+  - type: Passenger
+    type_specific: Icebreaker
+  - type: Passenger
+    type_specific: Inland Cargo
+  - type: Passenger
+    type_specific: Inland, Cruise Ship
+  - type: Passenger
+    type_specific: Inland, Fast Ship
+  - type: Passenger
+    type_specific: Inland Ferry
+  - type: Passenger
+    type_specific: Inland, Ferry
+  - type: Passenger
+    type_specific: Inland, Fishing Boat
+  - type: Passenger
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Passenger
+    type_specific: Inland, Motor Freighter
+  - type: Passenger
+    type_specific: Inland, Motor Tanker
+  - type: Passenger
+    type_specific: Inland, Motor Tanker, liquid cargo, type N
+  - type: Passenger
+    type_specific: Inland Passenger Ship
+  - type: Passenger
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Passenger
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Passenger
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Passenger
+    type_specific: Inland Ro-Ro Cargo Ship
+  - type: Passenger
+    type_specific: Inland, Unknown
+  - type: Passenger
+    type_specific: Landing Craft
+  - type: Passenger
+    type_specific: LPG Tanker
+  - type: Passenger
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Passenger
+    type_specific: Museum Ship
+  - type: Passenger
+    type_specific: Naval or Naval Auxiliary Vessel
+  - type: Passenger
+    type_specific: Offshore Supply Ship
+  - type: Passenger
+    type_specific: Oil or Chemical Tanker
+  - type: Passenger
+    type_specific: Oil Products Tanker
+  - type: Passenger
+    type_specific: Ore Carrier
+  - type: Passenger
+    type_specific: Passenger
+  - type: Passenger
+    type_specific: Passenger Landing Craft
+  - type: Passenger
+    type_specific: Passenger or Cargo Ship
+  - type: Passenger
+    type_specific: Passenger Ship
+  - type: Passenger
+    type_specific: Pilot Ship
+  - type: Passenger
+    type_specific: Pipe Layer
+  - type: Passenger
+    type_specific: Platform
+  - type: Passenger
+    type_specific: Reefer
+  - type: Passenger
+    type_specific: Research or Survey Vessel
+  - type: Passenger
+    type_specific: Ro-Ro Cargo
+  - type: Passenger
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Passenger
+    type_specific: Sailing Vessel
+  - type: Passenger
+    type_specific: Salvage or Rescue Vessel
+  - type: Passenger
+    type_specific: Special Vessel
+  - type: Passenger
+    type_specific: Standby Safety Vessel
+  - type: Passenger
+    type_specific: Supply Tender
+  - type: Passenger
+    type_specific: Supply Vessel
+  - type: Passenger
+    type_specific: Tanker
+  - type: Passenger
+    type_specific: Tender
+  - type: Passenger
+    type_specific: Training Ship
+  - type: Passenger
+    type_specific: Trawler
+  - type: Passenger
+    type_specific: Tug
+  - type: Passenger
+    type_specific: Tug or Supply Vessel
+  - type: Passenger
+    type_specific: Utility Vessel
+  - type: Passenger
+    type_specific: Vehicles Carrier
+  - type: Passenger
+    type_specific: Water Tanker
+  - type: Passenger
+    type_specific: Work Vessel
+  - type: Passenger
+    type_specific: Yacht
+  - type: Pilot Vessel
+    type_specific: Accommodation Barge
+  - type: Pilot Vessel
+    type_specific: Bulk Carrier
+  - type: Pilot Vessel
+    type_specific: Crew Boat
+  - type: Pilot Vessel
+    type_specific: Dredger
+  - type: Pilot Vessel
+    type_specific: Drilling Jack Up
+  - type: Pilot Vessel
+    type_specific: Drilling Rig
+  - type: Pilot Vessel
+    type_specific: Fishery Patrol Vessel
+  - type: Pilot Vessel
+    type_specific: Floating Storage or Production
+  - type: Pilot Vessel
+    type_specific: General Cargo
+  - type: Pilot Vessel
+    type_specific: Icebreaker
+  - type: Pilot Vessel
+    type_specific: Inland, Motor Freighter
+  - type: Pilot Vessel
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Pilot Vessel
+    type_specific: Inland, Pushtow, four barges at least one tanker
+  - type: Pilot Vessel
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: Pilot Vessel
+    type_specific: Inland Supply Vessel
+  - type: Pilot Vessel
+    type_specific: Inland, Unknown
+  - type: Pilot Vessel
+    type_specific: Landing Craft
+  - type: Pilot Vessel
+    type_specific: Offshore Supply Ship
+  - type: Pilot Vessel
+    type_specific: Oil or Chemical Tanker
+  - type: Pilot Vessel
+    type_specific: Passenger Ship
+  - type: Pilot Vessel
+    type_specific: Patrol Vessel
+  - type: Pilot Vessel
+    type_specific: Pilot Ship
+  - type: Pilot Vessel
+    type_specific: Pilot Vessel
+  - type: Pilot Vessel
+    type_specific: Platform
+  - type: Pilot Vessel
+    type_specific: Pollution Control Vessel
+  - type: Pilot Vessel
+    type_specific: Research or Survey Vessel
+  - type: Pilot Vessel
+    type_specific: Special Vessel
+  - type: Pilot Vessel
+    type_specific: Standby Safety Vessel
+  - type: Pilot Vessel
+    type_specific: Towing Vessel
+  - type: Pilot Vessel
+    type_specific: Trawler
+  - type: Pilot Vessel
+    type_specific: Tug
+  - type: Pilot Vessel
+    type_specific: Utility Vessel
+  - type: Pleasure Craft
+    type_specific: Anchor Handling Vessel
+  - type: Pleasure Craft
+    type_specific: Bulk Carrier
+  - type: Pleasure Craft
+    type_specific: Chemical Tanker
+  - type: Pleasure Craft
+    type_specific: Container Ship
+  - type: Pleasure Craft
+    type_specific: Crane Ship
+  - type: Pleasure Craft
+    type_specific: Crew Boat
+  - type: Pleasure Craft
+    type_specific: Diving Support Vessel
+  - type: Pleasure Craft
+    type_specific: Dredger
+  - type: Pleasure Craft
+    type_specific: Exhibition Ship
+  - type: Pleasure Craft
+    type_specific: Factory Trawler
+  - type: Pleasure Craft
+    type_specific: Fire Fighting Vessel
+  - type: Pleasure Craft
+    type_specific: Fish Carrier
+  - type: Pleasure Craft
+    type_specific: Fishery Patrol Vessel
+  - type: Pleasure Craft
+    type_specific: Fishery Research Vessel
+  - type: Pleasure Craft
+    type_specific: Fishing Vessel
+  - type: Pleasure Craft
+    type_specific: Floating Hotel or Restaurant
+  - type: Pleasure Craft
+    type_specific: General Cargo
+  - type: Pleasure Craft
+    type_specific: Hopper Barge
+  - type: Pleasure Craft
+    type_specific: Houseboat
+  - type: Pleasure Craft
+    type_specific: Icebreaker
+  - type: Pleasure Craft
+    type_specific: Inland, Bunkership
+  - type: Pleasure Craft
+    type_specific: Inland Cargo
+  - type: Pleasure Craft
+    type_specific: Inland, Cruise Ship
+  - type: Pleasure Craft
+    type_specific: Inland, Fishing Boat
+  - type: Pleasure Craft
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Pleasure Craft
+    type_specific: Inland, Motor Freighter
+  - type: Pleasure Craft
+    type_specific: Inland, Motor Tanker
+  - type: Pleasure Craft
+    type_specific: Inland, Motor Tanker, dry cargo as if liquid
+  - type: Pleasure Craft
+    type_specific: Inland, Motor Tanker, liquid cargo, type C
+  - type: Pleasure Craft
+    type_specific: Inland, Motor Tanker, liquid cargo, type N
+  - type: Pleasure Craft
+    type_specific: Inland, Object, not otherwise specified
+  - type: Pleasure Craft
+    type_specific: Inland Passenger Ship
+  - type: Pleasure Craft
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Pleasure Craft
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Pleasure Craft
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Pleasure Craft
+    type_specific: Inland, Pushtow, one cargo barge
+  - type: Pleasure Craft
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: Pleasure Craft
+    type_specific: Inland Tanker
+  - type: Pleasure Craft
+    type_specific: Inland, Tug, single
+  - type: Pleasure Craft
+    type_specific: Inland, Unknown
+  - type: Pleasure Craft
+    type_specific: Landing Craft
+  - type: Pleasure Craft
+    type_specific: Mooring Vessel
+  - type: Pleasure Craft
+    type_specific: Motor Hopper
+  - type: Pleasure Craft
+    type_specific: Museum Ship
+  - type: Pleasure Craft
+    type_specific: Naval or Naval Auxiliary Vessel
+  - type: Pleasure Craft
+    type_specific: Offshore Supply Ship
+  - type: Pleasure Craft
+    type_specific: Oil or Chemical Tanker
+  - type: Pleasure Craft
+    type_specific: Oil Products Tanker
+  - type: Pleasure Craft
+    type_specific: Passenger Ship
+  - type: Pleasure Craft
+    type_specific: Patrol Vessel
+  - type: Pleasure Craft
+    type_specific: Pilot Ship
+  - type: Pleasure Craft
+    type_specific: Platform
+  - type: Pleasure Craft
+    type_specific: Pleasure Craft
+  - type: Pleasure Craft
+    type_specific: Reefer
+  - type: Pleasure Craft
+    type_specific: Research or Survey Vessel
+  - type: Pleasure Craft
+    type_specific: Ro-Ro Cargo
+  - type: Pleasure Craft
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Pleasure Craft
+    type_specific: Sailing Vessel
+  - type: Pleasure Craft
+    type_specific: Salvage or Rescue Vessel
+  - type: Pleasure Craft
+    type_specific: Special Vessel
+  - type: Pleasure Craft
+    type_specific: Standby Safety Vessel
+  - type: Pleasure Craft
+    type_specific: Supply Tender
+  - type: Pleasure Craft
+    type_specific: Supply Vessel
+  - type: Pleasure Craft
+    type_specific: Towing Vessel
+  - type: Pleasure Craft
+    type_specific: Training Ship
+  - type: Pleasure Craft
+    type_specific: Trawler
+  - type: Pleasure Craft
+    type_specific: Tug
+  - type: Pleasure Craft
+    type_specific: Tug or Supply Vessel
+  - type: Pleasure Craft
+    type_specific: Utility Vessel
+  - type: Pleasure Craft
+    type_specific: Water Tanker
+  - type: Pleasure Craft
+    type_specific: Wine Tanker
+  - type: Pleasure Craft
+    type_specific: Work Vessel
+  - type: Pleasure Craft
+    type_specific: Yacht
+  - type: Port Hand Mark
+    type_specific: Drilling Jack Up
+  - type: Port Hand Mark
+    type_specific: Port Hand Mark
+  - type: Port Tender
+    type_specific: Bulk Carrier
+  - type: Port Tender
+    type_specific: Buoy-Laying Vessel
+  - type: Port Tender
+    type_specific: Container Ship
+  - type: Port Tender
+    type_specific: Crane Ship
+  - type: Port Tender
+    type_specific: Crew Boat
+  - type: Port Tender
+    type_specific: Deck Cargo Ship
+  - type: Port Tender
+    type_specific: Drilling Jack Up
+  - type: Port Tender
+    type_specific: Fire Fighting Vessel
+  - type: Port Tender
+    type_specific: Fishery Patrol Vessel
+  - type: Port Tender
+    type_specific: Fishing Vessel
+  - type: Port Tender
+    type_specific: Floating Storage or Production
+  - type: Port Tender
+    type_specific: General Cargo
+  - type: Port Tender
+    type_specific: Heavy Load Carrier
+  - type: Port Tender
+    type_specific: Inland, Ferry
+  - type: Port Tender
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Port Tender
+    type_specific: Inland, Object, not otherwise specified
+  - type: Port Tender
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Port Tender
+    type_specific: Inland, Pushboat, Single
+  - type: Port Tender
+    type_specific: Inland, Red Cross Ship
+  - type: Port Tender
+    type_specific: Inland Supply Vessel
+  - type: Port Tender
+    type_specific: Inland, Tug, single
+  - type: Port Tender
+    type_specific: Inland, Unit Carrier maritime
+  - type: Port Tender
+    type_specific: Inland, Unknown
+  - type: Port Tender
+    type_specific: Livestock Carrier
+  - type: Port Tender
+    type_specific: LNG Tanker
+  - type: Port Tender
+    type_specific: Motor Hopper
+  - type: Port Tender
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Port Tender
+    type_specific: Offshore Supply Ship
+  - type: Port Tender
+    type_specific: Oil or Chemical Tanker
+  - type: Port Tender
+    type_specific: Oil Products Tanker
+  - type: Port Tender
+    type_specific: Passenger Ship
+  - type: Port Tender
+    type_specific: Pilot Ship
+  - type: Port Tender
+    type_specific: Platform
+  - type: Port Tender
+    type_specific: Pollution Control Vessel
+  - type: Port Tender
+    type_specific: Port Tender
+  - type: Port Tender
+    type_specific: Pusher Tug
+  - type: Port Tender
+    type_specific: Research or Survey Vessel
+  - type: Port Tender
+    type_specific: Ro-Ro Cargo
+  - type: Port Tender
+    type_specific: Salvage or Rescue Vessel
+  - type: Port Tender
+    type_specific: Special Vessel
+  - type: Port Tender
+    type_specific: Supply Vessel
+  - type: Port Tender
+    type_specific: Training Ship
+  - type: Port Tender
+    type_specific: Trawler
+  - type: Port Tender
+    type_specific: Tug
+  - type: Port Tender
+    type_specific: Tug or Supply Vessel
+  - type: Port Tender
+    type_specific: Utility Vessel
+  - type: Port Tender
+    type_specific: Waste Disposal Vessel
+  - type: Port Tender
+    type_specific: Yacht
+  - type: Preferred Channel Port Hand
+    type_specific: Preferred Channel Port Hand
+  - type: Preferred Channel Port Hand
+    type_specific: Supply Tender
+  - type: Preferred Channel Starboard Hand
+    type_specific: Inland, Motor Freighter
+  - type: Preferred Channel Starboard Hand
+    type_specific: Preferred Channel Starboard Hand
+  - type: RACON
+    type_specific: RACON
+  - type: RACON
+    type_specific: Tug
+  - type: Reference Point
+    type_specific: Crew Boat
+  - type: Reference Point
+    type_specific: Drill Ship
+  - type: Reference Point
+    type_specific: Inland Cargo
+  - type: Reference Point
+    type_specific: Inland, Motor Freighter
+  - type: Reference Point
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Reference Point
+    type_specific: Inland, Tug, single
+  - type: Reference Point
+    type_specific: Inland, Unknown
+  - type: Reference Point
+    type_specific: Offshore Supply Ship
+  - type: Reference Point
+    type_specific: Reference Point
+  - type: Reserved
+    type_specific: Accommodation Barge
+  - type: Reserved
+    type_specific: Accommodation Jack Up
+  - type: Reserved
+    type_specific: Anchor Handling Vessel
+  - type: Reserved
+    type_specific: Bulk Carrier
+  - type: Reserved
+    type_specific: Buoy-Laying Vessel
+  - type: Reserved
+    type_specific: Cable Layer
+  - type: Reserved
+    type_specific: Container Ship
+  - type: Reserved
+    type_specific: Crane Barge
+  - type: Reserved
+    type_specific: Crane Ship
+  - type: Reserved
+    type_specific: Crew Boat
+  - type: Reserved
+    type_specific: Deck Cargo Pontoon
+  - type: Reserved
+    type_specific: Deck Cargo Ship
+  - type: Reserved
+    type_specific: Diving Support Vessel
+  - type: Reserved
+    type_specific: Drilling Jack Up
+  - type: Reserved
+    type_specific: Fire Fighting Vessel
+  - type: Reserved
+    type_specific: Fish Carrier
+  - type: Reserved
+    type_specific: Fishery Patrol Vessel
+  - type: Reserved
+    type_specific: Fishery Research Vessel
+  - type: Reserved
+    type_specific: Fish Factory
+  - type: Reserved
+    type_specific: Fishing Vessel
+  - type: Reserved
+    type_specific: Floating Storage or Production
+  - type: Reserved
+    type_specific: General Cargo
+  - type: Reserved
+    type_specific: Heavy Load Carrier
+  - type: Reserved
+    type_specific: Hopper Barge
+  - type: Reserved
+    type_specific: Hopper Dredger
+  - type: Reserved
+    type_specific: Icebreaker
+  - type: Reserved
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Reserved
+    type_specific: Inland, Motor Freighter
+  - type: Reserved
+    type_specific: Inland, Pushtow, one cargo barge
+  - type: Reserved
+    type_specific: Inland, Unknown
+  - type: Reserved
+    type_specific: Landing Craft
+  - type: Reserved
+    type_specific: Logistics Naval Vessel
+  - type: Reserved
+    type_specific: LPG Tanker
+  - type: Reserved
+    type_specific: Maintenance Platform
+  - type: Reserved
+    type_specific: Mining Vessel
+  - type: Reserved
+    type_specific: Motor Hopper
+  - type: Reserved
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Reserved
+    type_specific: Offshore Construction Jack Up
+  - type: Reserved
+    type_specific: Offshore Supply Ship
+  - type: Reserved
+    type_specific: Oil Products Tanker
+  - type: Reserved
+    type_specific: Passenger or Cargo Ship
+  - type: Reserved
+    type_specific: Passenger Ship
+  - type: Reserved
+    type_specific: Patrol Vessel
+  - type: Reserved
+    type_specific: Pilot Ship
+  - type: Reserved
+    type_specific: Pipelay Crane Vessel
+  - type: Reserved
+    type_specific: Pipe Layer
+  - type: Reserved
+    type_specific: Platform
+  - type: Reserved
+    type_specific: Pollution Control Vessel
+  - type: Reserved
+    type_specific: Pontoon
+  - type: Reserved
+    type_specific: Pusher Tug
+  - type: Reserved
+    type_specific: Repair Ship
+  - type: Reserved
+    type_specific: Research or Survey Vessel
+  - type: Reserved
+    type_specific: Reserved
+  - type: Reserved
+    type_specific: Ro-Ro Cargo
+  - type: Reserved
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Reserved
+    type_specific: Salvage or Rescue Vessel
+  - type: Reserved
+    type_specific: Special Vessel
+  - type: Reserved
+    type_specific: Suction Hopper Dredger
+  - type: Reserved
+    type_specific: Supply Vessel
+  - type: Reserved
+    type_specific: Towing Vessel
+  - type: Reserved
+    type_specific: Trailing Suction Hopper Dredger
+  - type: Reserved
+    type_specific: Training Ship
+  - type: Reserved
+    type_specific: Trawler
+  - type: Reserved
+    type_specific: Tug
+  - type: Reserved
+    type_specific: Tug or Supply Vessel
+  - type: Reserved
+    type_specific: Utility Vessel
+  - type: Reserved
+    type_specific: Water Tanker
+  - type: Reserved
+    type_specific: Well Stimulation Vessel
+  - type: Reserved
+    type_specific: Work Vessel
+  - type: Reserved
+    type_specific: Yacht
+  - type: Safe Water
+    type_specific: Drilling Jack Up
+  - type: Safe Water
+    type_specific: Fishing Vessel
+  - type: Safe Water
+    type_specific: Safe Water
+  - type: Safe Water
+    type_specific: Tug
+  - type: Sailing Vessel
+    type_specific: Accommodation Barge
+  - type: Sailing Vessel
+    type_specific: Anchor Handling Vessel
+  - type: Sailing Vessel
+    type_specific: Bucket Ladder Dredger
+  - type: Sailing Vessel
+    type_specific: Container Ship
+  - type: Sailing Vessel
+    type_specific: Cutter Suction Dredger
+  - type: Sailing Vessel
+    type_specific: Deck Cargo Ship
+  - type: Sailing Vessel
+    type_specific: Diving Support Platform
+  - type: Sailing Vessel
+    type_specific: Diving Support Vessel
+  - type: Sailing Vessel
+    type_specific: Exhibition Ship
+  - type: Sailing Vessel
+    type_specific: Factory Trawler
+  - type: Sailing Vessel
+    type_specific: Fire Fighting Vessel
+  - type: Sailing Vessel
+    type_specific: Fish Carrier
+  - type: Sailing Vessel
+    type_specific: Fishing Vessel
+  - type: Sailing Vessel
+    type_specific: General Cargo
+  - type: Sailing Vessel
+    type_specific: Heavy Load Carrier
+  - type: Sailing Vessel
+    type_specific: Houseboat
+  - type: Sailing Vessel
+    type_specific: Inland, Fishing Boat
+  - type: Sailing Vessel
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Sailing Vessel
+    type_specific: Inland, Motor Freighter
+  - type: Sailing Vessel
+    type_specific: Inland, Motor Tanker
+  - type: Sailing Vessel
+    type_specific: Inland, Motor Tanker, dry cargo as if liquid
+  - type: Sailing Vessel
+    type_specific: Inland, Motor Tanker, liquid cargo, type C
+  - type: Sailing Vessel
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Sailing Vessel
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Sailing Vessel
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Sailing Vessel
+    type_specific: Inland, Pushtow, one cargo barge
+  - type: Sailing Vessel
+    type_specific: Inland, Tankbarge, Gas
+  - type: Sailing Vessel
+    type_specific: Inland Tug
+  - type: Sailing Vessel
+    type_specific: Inland, Tug, one or more tows
+  - type: Sailing Vessel
+    type_specific: Inland, Unknown
+  - type: Sailing Vessel
+    type_specific: Landing Craft
+  - type: Sailing Vessel
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Sailing Vessel
+    type_specific: Offshore Construction Vessel
+  - type: Sailing Vessel
+    type_specific: Offshore Supply Ship
+  - type: Sailing Vessel
+    type_specific: Oil Products Tanker
+  - type: Sailing Vessel
+    type_specific: Passenger or Cargo Ship
+  - type: Sailing Vessel
+    type_specific: Passenger Ship
+  - type: Sailing Vessel
+    type_specific: Patrol Vessel
+  - type: Sailing Vessel
+    type_specific: Pilot Ship
+  - type: Sailing Vessel
+    type_specific: Reefer
+  - type: Sailing Vessel
+    type_specific: Research or Survey Vessel
+  - type: Sailing Vessel
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Sailing Vessel
+    type_specific: Sailing Vessel
+  - type: Sailing Vessel
+    type_specific: Special Vessel
+  - type: Sailing Vessel
+    type_specific: Supply Vessel
+  - type: Sailing Vessel
+    type_specific: Towing Vessel
+  - type: Sailing Vessel
+    type_specific: Training Ship
+  - type: Sailing Vessel
+    type_specific: Trawler
+  - type: Sailing Vessel
+    type_specific: Tug
+  - type: Sailing Vessel
+    type_specific: Tug or Supply Vessel
+  - type: Sailing Vessel
+    type_specific: Utility Vessel
+  - type: Sailing Vessel
+    type_specific: Work Vessel
+  - type: Sailing Vessel
+    type_specific: Yacht
+  - type: SAR
+    type_specific: Air Cushion Patrol Vessel
+  - type: SAR
+    type_specific: Anchor Handling Vessel
+  - type: SAR
+    type_specific: Buoy-Laying Vessel
+  - type: SAR
+    type_specific: Crew Boat
+  - type: SAR
+    type_specific: Diving Support Vessel
+  - type: SAR
+    type_specific: Fire Fighting Vessel
+  - type: SAR
+    type_specific: Fishery Patrol Vessel
+  - type: SAR
+    type_specific: Fishing Vessel
+  - type: SAR
+    type_specific: Icebreaker
+  - type: SAR
+    type_specific: Inland Cargo
+  - type: SAR
+    type_specific: Inland, Fast Ship
+  - type: SAR
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: SAR
+    type_specific: Inland Supply Vessel
+  - type: SAR
+    type_specific: Inland, Unknown
+  - type: SAR
+    type_specific: Maintenance Vessel
+  - type: SAR
+    type_specific: Multi Purpose Offshore Vessel
+  - type: SAR
+    type_specific: Naval or Naval Auxiliary Vessel
+  - type: SAR
+    type_specific: Offshore Safety Vessel
+  - type: SAR
+    type_specific: Offshore Supply Ship
+  - type: SAR
+    type_specific: Oil Products Tanker
+  - type: SAR
+    type_specific: Passenger Ship
+  - type: SAR
+    type_specific: Patrol Vessel
+  - type: SAR
+    type_specific: Platform
+  - type: SAR
+    type_specific: Pollution Control Vessel
+  - type: SAR
+    type_specific: Research or Survey Vessel
+  - type: SAR
+    type_specific: Salvage or Rescue Vessel
+  - type: SAR
+    type_specific: SAR
+  - type: SAR
+    type_specific: Special Vessel
+  - type: SAR
+    type_specific: Standby Safety Vessel
+  - type: SAR
+    type_specific: Supply Vessel
+  - type: SAR
+    type_specific: Tender
+  - type: SAR
+    type_specific: Trawler
+  - type: SAR
+    type_specific: Tug
+  - type: SAR
+    type_specific: Tug or Ice Breaker
+  - type: SAR
+    type_specific: Tug or Supply Vessel
+  - type: SAR
+    type_specific: Utility Vessel
+  - type: SAR
+    type_specific: Yacht
+  - type: SAR Aircraft
+    type_specific: Bulk Carrier
+  - type: SAR Aircraft
+    type_specific: Crane Ship
+  - type: SAR Aircraft
+    type_specific: Crew Boat
+  - type: SAR Aircraft
+    type_specific: Fishing Vessel
+  - type: SAR Aircraft
+    type_specific: Icebreaker
+  - type: SAR Aircraft
+    type_specific: Inland Dredger
+  - type: SAR Aircraft
+    type_specific: Inland, Ferry
+  - type: SAR Aircraft
+    type_specific: Inland, Motor Freighter
+  - type: SAR Aircraft
+    type_specific: Inland, Motor Tanker
+  - type: SAR Aircraft
+    type_specific: Inland, Motor Tanker, liquid cargo, type C
+  - type: SAR Aircraft
+    type_specific: Inland, Object, not otherwise specified
+  - type: SAR Aircraft
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: SAR Aircraft
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: SAR Aircraft
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: SAR Aircraft
+    type_specific: Inland Tanker
+  - type: SAR Aircraft
+    type_specific: Inland, Unknown
+  - type: SAR Aircraft
+    type_specific: Multi Purpose Offshore Vessel
+  - type: SAR Aircraft
+    type_specific: Offshore Supply Ship
+  - type: SAR Aircraft
+    type_specific: Platform
+  - type: SAR Aircraft
+    type_specific: Research or Survey Vessel
+  - type: SAR Aircraft
+    type_specific: SAR Aircraft
+  - type: SAR Aircraft
+    type_specific: Supply Vessel
+  - type: SAR Aircraft
+    type_specific: Tug
+  - type: SAR Aircraft
+    type_specific: Utility Vessel
+  - type: Search and Rescue Aircraft
+    type_specific: Search and Rescue Aircraft
+  - type: Search and Rescue Vessel
+    type_specific: Search and Rescue Vessel
+  - type: Spare
+    type_specific: Fishing Vessel
+  - type: Spare
+    type_specific: Spare
+  - type: Spare
+    type_specific: Tug or Supply Vessel
+  - type: Special Craft
+    type_specific: Anchor Handling Vessel
+  - type: Special Craft
+    type_specific: Bulk Carrier
+  - type: Special Craft
+    type_specific: Buoy-Laying Vessel
+  - type: Special Craft
+    type_specific: Crane Ship
+  - type: Special Craft
+    type_specific: Diving Support Vessel
+  - type: Special Craft
+    type_specific: Dredger
+  - type: Special Craft
+    type_specific: Drill Ship
+  - type: Special Craft
+    type_specific: Fire Fighting Vessel
+  - type: Special Craft
+    type_specific: Fishery Patrol Vessel
+  - type: Special Craft
+    type_specific: Fishery Research Vessel
+  - type: Special Craft
+    type_specific: General Cargo
+  - type: Special Craft
+    type_specific: Heavy Load Carrier
+  - type: Special Craft
+    type_specific: Hopper Dredger
+  - type: Special Craft
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Special Craft
+    type_specific: Inland, Motor Freighter
+  - type: Special Craft
+    type_specific: Inland, Pushtow, two cargo barges
+  - type: Special Craft
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: Special Craft
+    type_specific: Inland, Unknown
+  - type: Special Craft
+    type_specific: Landing Craft
+  - type: Special Craft
+    type_specific: Livestock Carrier
+  - type: Special Craft
+    type_specific: Motor Hopper
+  - type: Special Craft
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Special Craft
+    type_specific: Offshore Supply Ship
+  - type: Special Craft
+    type_specific: Passenger Landing Craft
+  - type: Special Craft
+    type_specific: Passenger or Cargo Ship
+  - type: Special Craft
+    type_specific: Passenger Ship
+  - type: Special Craft
+    type_specific: Patrol Vessel
+  - type: Special Craft
+    type_specific: Platform
+  - type: Special Craft
+    type_specific: Replenishment Vessel
+  - type: Special Craft
+    type_specific: Research or Survey Vessel
+  - type: Special Craft
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Special Craft
+    type_specific: Special Craft
+  - type: Special Craft
+    type_specific: Special Vessel
+  - type: Special Craft
+    type_specific: Standby Safety Vessel
+  - type: Special Craft
+    type_specific: Suction Dredger
+  - type: Special Craft
+    type_specific: Supply Vessel
+  - type: Special Craft
+    type_specific: Tank Barge
+  - type: Special Craft
+    type_specific: Training Ship
+  - type: Special Craft
+    type_specific: Trawler
+  - type: Special Craft
+    type_specific: Tug
+  - type: Special Craft
+    type_specific: Tug or Supply Vessel
+  - type: Special Craft
+    type_specific: Utility Vessel
+  - type: Special Craft
+    type_specific: Work Vessel
+  - type: Special Craft
+    type_specific: Yacht
+  - type: Starboard Hand Mark
+    type_specific: Crew Boat
+  - type: Starboard Hand Mark
+    type_specific: Starboard Hand Mark
+  - type: Tanker
+    type_specific: Aggregates Carrier
+  - type: Tanker
+    type_specific: Anchor Handling Vessel
+  - type: Tanker
+    type_specific: Asphalt or Bitumen Tanker
+  - type: Tanker
+    type_specific: Bulk Carrier
+  - type: Tanker
+    type_specific: Bulker
+  - type: Tanker
+    type_specific: Bunkering Tanker
+  - type: Tanker
+    type_specific: Buoy-Laying Vessel
+  - type: Tanker
+    type_specific: Cabu Carrier
+  - type: Tanker
+    type_specific: Cargo Barge
+  - type: Tanker
+    type_specific: Cargo or Containership
+  - type: Tanker
+    type_specific: Cement Carrier
+  - type: Tanker
+    type_specific: Chemical Tanker
+  - type: Tanker
+    type_specific: CO2 Tanker
+  - type: Tanker
+    type_specific: Container Ship
+  - type: Tanker
+    type_specific: Crane Ship
+  - type: Tanker
+    type_specific: Crew Boat
+  - type: Tanker
+    type_specific: Crude Oil
+  - type: Tanker
+    type_specific: Crude Oil Tanker
+  - type: Tanker
+    type_specific: Dredger
+  - type: Tanker
+    type_specific: Drilling Jack Up
+  - type: Tanker
+    type_specific: Drilling Rig
+  - type: Tanker
+    type_specific: Drill Ship
+  - type: Tanker
+    type_specific: Edible Oil Tanker
+  - type: Tanker
+    type_specific: Fire Fighting Vessel
+  - type: Tanker
+    type_specific: Fish Carrier
+  - type: Tanker
+    type_specific: Fishing Vessel
+  - type: Tanker
+    type_specific: Floating Storage or Production
+  - type: Tanker
+    type_specific: General Cargo
+  - type: Tanker
+    type_specific: Hopper Dredger
+  - type: Tanker
+    type_specific: Hydrofoil
+  - type: Tanker
+    type_specific: Inland, Barge, Tanker, Chemical
+  - type: Tanker
+    type_specific: Inland, Bunkership
+  - type: Tanker
+    type_specific: Inland Cargo
+  - type: Tanker
+    type_specific: Inland, Freightbarge with Containers
+  - type: Tanker
+    type_specific: Inland, Gas Tanker
+  - type: Tanker
+    type_specific: Inland, Liquified Gas Tanker
+  - type: Tanker
+    type_specific: Inland, Motor Freighter
+  - type: Tanker
+    type_specific: Inland, Motor Freighter pushing Tank-ship(s)
+  - type: Tanker
+    type_specific: Inland, Motor Freighter with Tanker
+  - type: Tanker
+    type_specific: Inland, Motor Tanker
+  - type: Tanker
+    type_specific: Inland, Motor Tanker, dry cargo as if liquid
+  - type: Tanker
+    type_specific: Inland, Motor Tanker, liquid cargo, type C
+  - type: Tanker
+    type_specific: Inland, Motor Tanker, liquid cargo, type N
+  - type: Tanker
+    type_specific: Inland, Motor Tanker, Tug
+  - type: Tanker
+    type_specific: Inland Passenger Ship
+  - type: Tanker
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Tanker
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Tanker
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Tanker
+    type_specific: Inland, Pushboat, Single
+  - type: Tanker
+    type_specific: Inland, Pushtow, five barges at least one tanker
+  - type: Tanker
+    type_specific: Inland, Pushtow, four barges at least one tanker
+  - type: Tanker
+    type_specific: Inland, Pushtow, one cargo barge
+  - type: Tanker
+    type_specific: Inland, Pushtow, one tank or gas barge
+  - type: Tanker
+    type_specific: Inland, Pushtow, six barges at least one tanker
+  - type: Tanker
+    type_specific: Inland, Pushtow, three barges at least one tanker
+  - type: Tanker
+    type_specific: Inland, Pushtow, two barges at least one tanker
+  - type: Tanker
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: Tanker
+    type_specific: Inland, Tankbarge
+  - type: Tanker
+    type_specific: Inland, Tankbarge, liquid cargo, type C
+  - type: Tanker
+    type_specific: Inland, Tankbarge, liquid cargo, type N
+  - type: Tanker
+    type_specific: Inland Tanker
+  - type: Tanker
+    type_specific: Inland, Tanker
+  - type: Tanker
+    type_specific: Inland, Tug, single
+  - type: Tanker
+    type_specific: Inland, Tug, Tanker
+  - type: Tanker
+    type_specific: Inland, Unknown
+  - type: Tanker
+    type_specific: Landing Craft
+  - type: Tanker
+    type_specific: Livestock Carrier
+  - type: Tanker
+    type_specific: LNG Tanker
+  - type: Tanker
+    type_specific: LPG or Chemical Tanker
+  - type: Tanker
+    type_specific: LPG Tanker
+  - type: Tanker
+    type_specific: Motor Hopper
+  - type: Tanker
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Tanker
+    type_specific: Obo Carrier
+  - type: Tanker
+    type_specific: Offshore Construction Jack Up
+  - type: Tanker
+    type_specific: Offshore Supply Ship
+  - type: Tanker
+    type_specific: Oil or Chemical Tanker
+  - type: Tanker
+    type_specific: Oil Products Tanker
+  - type: Tanker
+    type_specific: Ore or Oil Carrier
+  - type: Tanker
+    type_specific: Passenger or Cargo Ship
+  - type: Tanker
+    type_specific: Passenger Ship
+  - type: Tanker
+    type_specific: Patrol Vessel
+  - type: Tanker
+    type_specific: Pilot Ship
+  - type: Tanker
+    type_specific: Pipe Burying Vessel
+  - type: Tanker
+    type_specific: Pipelay Crane Vessel
+  - type: Tanker
+    type_specific: Platform
+  - type: Tanker
+    type_specific: Pollution Control Vessel
+  - type: Tanker
+    type_specific: Production Testing Vessel
+  - type: Tanker
+    type_specific: Pusher Tug
+  - type: Tanker
+    type_specific: Reefer
+  - type: Tanker
+    type_specific: Replenishment Vessel
+  - type: Tanker
+    type_specific: Research or Survey Vessel
+  - type: Tanker
+    type_specific: Ro-Ro Cargo
+  - type: Tanker
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Tanker
+    type_specific: Salvage or Rescue Vessel
+  - type: Tanker
+    type_specific: Shuttle Tanker
+  - type: Tanker
+    type_specific: Special Vessel
+  - type: Tanker
+    type_specific: Standby Safety Vessel
+  - type: Tanker
+    type_specific: Suction Hopper Dredger
+  - type: Tanker
+    type_specific: Supply Vessel
+  - type: Tanker
+    type_specific: Tank Barge
+  - type: Tanker
+    type_specific: Tank-Cleaning Vessel
+  - type: Tanker
+    type_specific: Tanker
+  - type: Tanker
+    type_specific: Tender
+  - type: Tanker
+    type_specific: Towing Vessel
+  - type: Tanker
+    type_specific: Training Ship
+  - type: Tanker
+    type_specific: Trawler
+  - type: Tanker
+    type_specific: Tug
+  - type: Tanker
+    type_specific: Tug or Supply Vessel
+  - type: Tanker
+    type_specific: Utility Vessel
+  - type: Tanker
+    type_specific: Vehicles Carrier
+  - type: Tanker
+    type_specific: Waste Disposal Vessel
+  - type: Tanker
+    type_specific: Water Tanker
+  - type: Tanker
+    type_specific: Wine Tanker
+  - type: Tanker
+    type_specific: Yacht
+  - type: Tanker - Hazard B
+    type_specific: Asphalt or Bitumen Tanker
+  - type: Tanker - Hazard B
+    type_specific: Bunkering Tanker
+  - type: Tanker - Hazard B
+    type_specific: Chemical Tanker
+  - type: Tanker - Hazard B
+    type_specific: Crude Oil Tanker
+  - type: Tanker - Hazard B
+    type_specific: Floating Storage or Production
+  - type: Tanker - Hazard B
+    type_specific: General Cargo
+  - type: Tanker - Hazard B
+    type_specific: Inland, Motor Tanker
+  - type: Tanker - Hazard B
+    type_specific: Inland Tanker
+  - type: Tanker - Hazard B
+    type_specific: Inland, Unknown
+  - type: Tanker - Hazard B
+    type_specific: LNG Tanker
+  - type: Tanker - Hazard B
+    type_specific: LPG Tanker
+  - type: Tanker - Hazard B
+    type_specific: Offshore Supply Ship
+  - type: Tanker - Hazard B
+    type_specific: Oil or Chemical Tanker
+  - type: Tanker - Hazard B
+    type_specific: Oil Products Tanker
+  - type: Tanker - Hazard B
+    type_specific: Passenger Ship
+  - type: Tanker - Hazard B
+    type_specific: Pusher Tug
+  - type: Tanker - Hazard B
+    type_specific: Shuttle Tanker
+  - type: Tanker - Hazard B
+    type_specific: Tanker
+  - type: Tanker - Hazard B
+    type_specific: Tanker - Hazard B
+  - type: Tanker - Hazard B
+    type_specific: Tug
+  - type: "Tanker: Hazardous category A"
+    type_specific: Oil Products
+  - type: "Tanker: Hazardous category A"
+    type_specific: "Tanker: Hazardous category A"
+  - type: "Tanker: Hazardous category B"
+    type_specific: Oil or Chemical Tanker
+  - type: "Tanker: Hazardous category B"
+    type_specific: "Tanker: Hazardous category B"
+  - type: "Tanker: Hazardous category C"
+    type_specific: "Tanker: Hazardous category C"
+  - type: "Tanker: Hazardous category D"
+    type_specific: "Tanker: Hazardous category D"
+  - type: Tug
+    type_specific: Accommodation Vessel
+  - type: Tug
+    type_specific: Anchor Handling Vessel
+  - type: Tug
+    type_specific: Articulated Pusher Tug
+  - type: Tug
+    type_specific: Bulk Carrier
+  - type: Tug
+    type_specific: Bunkering Tanker
+  - type: Tug
+    type_specific: Buoy-Laying Vessel
+  - type: Tug
+    type_specific: Cable Layer
+  - type: Tug
+    type_specific: Cargo Barge
+  - type: Tug
+    type_specific: Cargo or Containership
+  - type: Tug
+    type_specific: Chemical Tanker
+  - type: Tug
+    type_specific: Container Ship
+  - type: Tug
+    type_specific: Crane Barge
+  - type: Tug
+    type_specific: Crane Ship
+  - type: Tug
+    type_specific: Crew Boat
+  - type: Tug
+    type_specific: Crude Oil Tanker
+  - type: Tug
+    type_specific: Deck Cargo Ship
+  - type: Tug
+    type_specific: Diving Support Vessel
+  - type: Tug
+    type_specific: Dredger
+  - type: Tug
+    type_specific: Drill Barge
+  - type: Tug
+    type_specific: Drilling Jack Up
+  - type: Tug
+    type_specific: Drilling Rig
+  - type: Tug
+    type_specific: Fire Fighting Vessel
+  - type: Tug
+    type_specific: Fishery Patrol Vessel
+  - type: Tug
+    type_specific: Fishing Vessel
+  - type: Tug
+    type_specific: Floating Storage or Production
+  - type: Tug
+    type_specific: General Cargo
+  - type: Tug
+    type_specific: Heavy Load Carrier
+  - type: Tug
+    type_specific: Icebreaker
+  - type: Tug
+    type_specific: Inland, Bunkership
+  - type: Tug
+    type_specific: Inland Cargo
+  - type: Tug
+    type_specific: Inland, Container Vessel
+  - type: Tug
+    type_specific: Inland, Freightbarge with Containers
+  - type: Tug
+    type_specific: Inland, Motor Freighter
+  - type: Tug
+    type_specific: Inland, Motor Freighter Pushing Freighter(s)
+  - type: Tug
+    type_specific: Inland, Motor Freighter pushing Tank-ship(s)
+  - type: Tug
+    type_specific: Inland, Motor Freighter, Tug
+  - type: Tug
+    type_specific: Inland, Motor Tanker
+  - type: Tug
+    type_specific: Inland, Motor Tanker, liquid cargo, type C
+  - type: Tug
+    type_specific: Inland, Object, not otherwise specified
+  - type: Tug
+    type_specific: Inland, Object, Towed, not otherwise specified
+  - type: Tug
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Tug
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Tug
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Tug
+    type_specific: Inland, Pushboat, Single
+  - type: Tug
+    type_specific: Inland, Pushtow, five cargo barges
+  - type: Tug
+    type_specific: Inland, Pushtow, four cargo barges
+  - type: Tug
+    type_specific: Inland, Pushtow, nine or more barges
+  - type: Tug
+    type_specific: Inland, Pushtow, one cargo barge
+  - type: Tug
+    type_specific: Inland, Pushtow, one tank or gas barge
+  - type: Tug
+    type_specific: Inland, Pushtow, six barges at least one tanker
+  - type: Tug
+    type_specific: Inland, Pushtow, six cargo barges
+  - type: Tug
+    type_specific: Inland, Pushtow, three cargo barges
+  - type: Tug
+    type_specific: Inland, Pushtow, two cargo barges
+  - type: Tug
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: Tug
+    type_specific: Inland Supply Vessel
+  - type: Tug
+    type_specific: Inland, Tankbarge, Gas
+  - type: Tug
+    type_specific: Inland Tug
+  - type: Tug
+    type_specific: Inland, Tug, assisting a vessel or combination
+  - type: Tug
+    type_specific: Inland, Tug, Freighter
+  - type: Tug
+    type_specific: Inland, Tug Freighter, coupled
+  - type: Tug
+    type_specific: Inland, Tug, Freighter or Tanker, coupled
+  - type: Tug
+    type_specific: Inland, Tug, one or more tows
+  - type: Tug
+    type_specific: Inland, Tug, single
+  - type: Tug
+    type_specific: Inland, Unknown
+  - type: Tug
+    type_specific: Landing Craft
+  - type: Tug
+    type_specific: LNG Tanker
+  - type: Tug
+    type_specific: Logistics Naval Vessel
+  - type: Tug
+    type_specific: LPG Tanker
+  - type: Tug
+    type_specific: Mooring Vessel
+  - type: Tug
+    type_specific: Motor Hopper
+  - type: Tug
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Tug
+    type_specific: Museum Ship
+  - type: Tug
+    type_specific: Offshore Safety Vessel
+  - type: Tug
+    type_specific: Offshore Supply Ship
+  - type: Tug
+    type_specific: Oil or Chemical Tanker
+  - type: Tug
+    type_specific: Oil Products Tanker
+  - type: Tug
+    type_specific: Ore Carrier
+  - type: Tug
+    type_specific: Ore or Oil Carrier
+  - type: Tug
+    type_specific: Passenger or Cargo Ship
+  - type: Tug
+    type_specific: Passenger Ship
+  - type: Tug
+    type_specific: Patrol Vessel
+  - type: Tug
+    type_specific: Pilot Ship
+  - type: Tug
+    type_specific: Pipelay Crane Vessel
+  - type: Tug
+    type_specific: Pipe Layer
+  - type: Tug
+    type_specific: Platform
+  - type: Tug
+    type_specific: Pollution Control Vessel
+  - type: Tug
+    type_specific: Pontoon
+  - type: Tug
+    type_specific: Power Station Vessel
+  - type: Tug
+    type_specific: Production Testing Vessel
+  - type: Tug
+    type_specific: Pusher Tug
+  - type: Tug
+    type_specific: Research or Survey Vessel
+  - type: Tug
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Tug
+    type_specific: Salvage or Rescue Vessel
+  - type: Tug
+    type_specific: Special Vessel
+  - type: Tug
+    type_specific: Standby Safety Vessel
+  - type: Tug
+    type_specific: Supply Tender
+  - type: Tug
+    type_specific: Supply Vessel
+  - type: Tug
+    type_specific: Tender
+  - type: Tug
+    type_specific: Towing Vessel
+  - type: Tug
+    type_specific: Training Ship
+  - type: Tug
+    type_specific: Trawler
+  - type: Tug
+    type_specific: Tug
+  - type: Tug
+    type_specific: Tug or Ice Breaker
+  - type: Tug
+    type_specific: Tug or Supply Vessel
+  - type: Tug
+    type_specific: Utility Vessel
+  - type: Tug
+    type_specific: Waste Disposal Vessel
+  - type: Tug
+    type_specific: Well Stimulation Vessel
+  - type: Tug
+    type_specific: Work Pontoon
+  - type: Tug
+    type_specific: Work Vessel
+  - type: Tug
+    type_specific: Yacht
+  - type: Unspecified
+    type_specific: Cable Layer
+  - type: Unspecified
+    type_specific: Crane Barge
+  - type: Unspecified
+    type_specific: Drilling Jack Up
+  - type: Unspecified
+    type_specific: Fishery Patrol Vessel
+  - type: Unspecified
+    type_specific: Fishing Vessel
+  - type: Unspecified
+    type_specific: Floating Crane
+  - type: Unspecified
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Unspecified
+    type_specific: Landing Craft
+  - type: Unspecified
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Unspecified
+    type_specific: Offshore Supply Ship
+  - type: Unspecified
+    type_specific: Oil Products Tanker
+  - type: Unspecified
+    type_specific: Passenger Ship
+  - type: Unspecified
+    type_specific: Platform
+  - type: Unspecified
+    type_specific: Pollution Control Vessel
+  - type: Unspecified
+    type_specific: Research or Survey Vessel
+  - type: Unspecified
+    type_specific: Ro-Ro Cargo
+  - type: Unspecified
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Unspecified
+    type_specific: Tug
+  - type: Unspecified
+    type_specific: Unspecified
+  - type: WIG
+    type_specific: Inland, Motor Freighter
+  - type: WIG
+    type_specific: Inland, Unknown
+  - type: WIG
+    type_specific: WIG
+  - type: Wing In Grnd
+    type_specific: Anchor Handling Vessel
+  - type: Wing In Grnd
+    type_specific: Bulk Carrier
+  - type: Wing In Grnd
+    type_specific: Bunkering Tanker
+  - type: Wing In Grnd
+    type_specific: Chemical Tanker
+  - type: Wing In Grnd
+    type_specific: Container Ship
+  - type: Wing In Grnd
+    type_specific: Crane Ship
+  - type: Wing In Grnd
+    type_specific: Crew Boat
+  - type: Wing In Grnd
+    type_specific: Crude Oil Tanker
+  - type: Wing In Grnd
+    type_specific: Deck Cargo Ship
+  - type: Wing In Grnd
+    type_specific: Diving Support Vessel
+  - type: Wing In Grnd
+    type_specific: Drill Barge
+  - type: Wing In Grnd
+    type_specific: Drilling Jack Up
+  - type: Wing In Grnd
+    type_specific: Drilling Rig
+  - type: Wing In Grnd
+    type_specific: Drill Ship
+  - type: Wing In Grnd
+    type_specific: Edible Oil Tanker
+  - type: Wing In Grnd
+    type_specific: Fire Fighting Vessel
+  - type: Wing In Grnd
+    type_specific: Fish Carrier
+  - type: Wing In Grnd
+    type_specific: Fishery Research Vessel
+  - type: Wing In Grnd
+    type_specific: Fishing Vessel
+  - type: Wing In Grnd
+    type_specific: General Cargo
+  - type: Wing In Grnd
+    type_specific: Heavy Load Carrier
+  - type: Wing In Grnd
+    type_specific: Hopper Dredger
+  - type: Wing In Grnd
+    type_specific: Hydrofoil
+  - type: Wing In Grnd
+    type_specific: Inland, Container Vessel
+  - type: Wing In Grnd
+    type_specific: Inland, Cruise Ship
+  - type: Wing In Grnd
+    type_specific: Inland, Ferry
+  - type: Wing In Grnd
+    type_specific: Inland, Fishing Boat
+  - type: Wing In Grnd
+    type_specific: Inland, Freightbarge with Containers
+  - type: Wing In Grnd
+    type_specific: Inland, General Cargo maritime
+  - type: Wing In Grnd
+    type_specific: Inland, Maintainance Craft, Cableship, Dredger
+  - type: Wing In Grnd
+    type_specific: Inland, Motor Freighter
+  - type: Wing In Grnd
+    type_specific: Inland, Motor Freighter Pushing Freighter(s)
+  - type: Wing In Grnd
+    type_specific: Inland, Motor Freighter, Tug
+  - type: Wing In Grnd
+    type_specific: Inland, Motor Freighter with Ships Alongside
+  - type: Wing In Grnd
+    type_specific: Inland, Motor Tanker
+  - type: Wing In Grnd
+    type_specific: Inland, Motor Tanker, dry cargo as if liquid
+  - type: Wing In Grnd
+    type_specific: Inland, Motor Tanker, liquid cargo, type C
+  - type: Wing In Grnd
+    type_specific: Inland, Motor Tanker, liquid cargo, type N
+  - type: Wing In Grnd
+    type_specific: Inland, Object, not otherwise specified
+  - type: Wing In Grnd
+    type_specific: Inland, Object, Towed, not otherwise specified
+  - type: Wing In Grnd
+    type_specific: Inland, Passenger Ship, Ferry, Cruise ship
+  - type: Wing In Grnd
+    type_specific: Inland, Passenger Ship without Accommodation
+  - type: Wing In Grnd
+    type_specific: Inland, Pleasure Craft, >20 metres
+  - type: Wing In Grnd
+    type_specific: Inland, Pushboat, Single
+  - type: Wing In Grnd
+    type_specific: Inland, Pushtow, eigth cargo barges
+  - type: Wing In Grnd
+    type_specific: Inland, Pushtow, four cargo barges
+  - type: Wing In Grnd
+    type_specific: Inland, Pushtow, one cargo barge
+  - type: Wing In Grnd
+    type_specific: Inland, Pushtow, one tank or gas barge
+  - type: Wing In Grnd
+    type_specific: Inland, Pushtow, seven cargo barges
+  - type: Wing In Grnd
+    type_specific: Inland, Pushtow, six cargo barges
+  - type: Wing In Grnd
+    type_specific: Inland, Pushtow, two cargo barges
+  - type: Wing In Grnd
+    type_specific: Inland, Service Vessel, Police Patrol
+  - type: Wing In Grnd
+    type_specific: Inland Supply Vessel
+  - type: Wing In Grnd
+    type_specific: Inland Tanker
+  - type: Wing In Grnd
+    type_specific: Inland, Tug, single
+  - type: Wing In Grnd
+    type_specific: Inland, Unknown
+  - type: Wing In Grnd
+    type_specific: Landing Craft
+  - type: Wing In Grnd
+    type_specific: LPG Tanker
+  - type: Wing In Grnd
+    type_specific: Multi Purpose Offshore Vessel
+  - type: Wing In Grnd
+    type_specific: Offshore Supply Ship
+  - type: Wing In Grnd
+    type_specific: Oil or Chemical Tanker
+  - type: Wing In Grnd
+    type_specific: Oil Products Tanker
+  - type: Wing In Grnd
+    type_specific: Passenger Landing Craft
+  - type: Wing In Grnd
+    type_specific: Passenger or Cargo Ship
+  - type: Wing In Grnd
+    type_specific: Passenger Ship
+  - type: Wing In Grnd
+    type_specific: Patrol Vessel
+  - type: Wing In Grnd
+    type_specific: Platform
+  - type: Wing In Grnd
+    type_specific: Pollution Control Vessel
+  - type: Wing In Grnd
+    type_specific: Pusher Tug
+  - type: Wing In Grnd
+    type_specific: Repair Ship
+  - type: Wing In Grnd
+    type_specific: Research or Survey Vessel
+  - type: Wing In Grnd
+    type_specific: Ro-Ro Cargo
+  - type: Wing In Grnd
+    type_specific: Ro-Ro or Passenger Ship
+  - type: Wing In Grnd
+    type_specific: Special Vessel
+  - type: Wing In Grnd
+    type_specific: Supply Vessel
+  - type: Wing In Grnd
+    type_specific: Towing Vessel
+  - type: Wing In Grnd
+    type_specific: Training Ship
+  - type: Wing In Grnd
+    type_specific: Trawler
+  - type: Wing In Grnd
+    type_specific: Tug
+  - type: Wing In Grnd
+    type_specific: Tug or Supply Vessel
+  - type: Wing In Grnd
+    type_specific: Utility Vessel
+  - type: Wing In Grnd
+    type_specific: Wing In Grnd
+  - type: Wing In Grnd
+    type_specific: Work Vessel
+  - type: Wing In Grnd
+    type_specific: Yacht

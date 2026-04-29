@@ -1,0 +1,27 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Логи и артефакты запуска
+*.log
+vessels_enriched.json
+vessels_enriched.csv
+snapshots/
+
+# Секреты (если появятся локальные файлы)
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
